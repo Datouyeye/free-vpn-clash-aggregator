@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:05:57.163618+00:00",
+  "generated_at": "2026-11-28T19:57:46.744607+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
@@ -9,12 +9,12 @@
     "Au1rxx/free-vpn-subscriptions": 560,
     "awesome-vpn/awesome-vpn": 9,
     "vxiaov/free_proxies": 28,
-    "ermaozi/get_subscribe": 299,
-    "anaer/Sub": 1997,
+    "ermaozi/get_subscribe": 274,
+    "anaer/Sub": 1764,
     "ermaozi01/free_clash_vpn": 0,
-    "peasoft/NoMoreWalls": 10,
-    "NiceVPN123/NiceVPN": 3129,
-    "chengaopan/AutoMergePublicNodes": 10
+    "peasoft/NoMoreWalls": 5,
+    "NiceVPN123/NiceVPN": 3130,
+    "chengaopan/AutoMergePublicNodes": 1
   },
   "sources": [
     {
@@ -49,43 +49,43 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 357,
-      "kept": 299
+      "received": 346,
+      "kept": 274
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 2096,
-      "kept": 1997
+      "received": 1796,
+      "kept": 1764
     },
     {
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
-      "received": 12,
+      "received": 30,
       "kept": 0
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 101,
-      "kept": 10
+      "received": 98,
+      "kept": 5
     },
     {
       "name": "NiceVPN123/NiceVPN",
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
       "ok": true,
       "received": 3646,
-      "kept": 3129
+      "kept": 3130
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 111,
-      "kept": 10
+      "received": 100,
+      "kept": 1
     }
   ]
 }
