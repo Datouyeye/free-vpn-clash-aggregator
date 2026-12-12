@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T11:00:27.350277+00:00",
+  "generated_at": "2026-12-12T04:02:25.570158+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
   "usable_sources": 10,
   "kept_per_source": {
     "PuddinCat/BestClash": 16,
-    "Au1rxx/free-vpn-subscriptions": 568,
-    "awesome-vpn/awesome-vpn": 7,
+    "Au1rxx/free-vpn-subscriptions": 182,
+    "awesome-vpn/awesome-vpn": 11,
     "vxiaov/free_proxies": 28,
-    "ermaozi/get_subscribe": 284,
-    "anaer/Sub": 2230,
-    "ermaozi01/free_clash_vpn": 10,
-    "peasoft/NoMoreWalls": 5,
+    "ermaozi/get_subscribe": 292,
+    "anaer/Sub": 1776,
+    "ermaozi01/free_clash_vpn": 13,
+    "peasoft/NoMoreWalls": 33,
     "NiceVPN123/NiceVPN": 3131,
     "chengaopan/AutoMergePublicNodes": 0
   },
@@ -28,15 +28,15 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1483,
-      "kept": 568
+      "received": 224,
+      "kept": 182
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
-      "received": 15,
-      "kept": 7
+      "received": 11,
+      "kept": 11
     },
     {
       "name": "vxiaov/free_proxies",
@@ -49,29 +49,29 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 345,
-      "kept": 284
+      "received": 327,
+      "kept": 292
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 2373,
-      "kept": 2230
+      "received": 1796,
+      "kept": 1776
     },
     {
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
       "received": 30,
-      "kept": 10
+      "kept": 13
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 91,
-      "kept": 5
+      "received": 121,
+      "kept": 33
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -84,7 +84,7 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 91,
+      "received": 121,
       "kept": 0
     }
   ]
