@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T08:35:31.941264+00:00",
+  "generated_at": "2026-12-19T14:38:34.644545+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
   "usable_sources": 10,
   "kept_per_source": {
     "PuddinCat/BestClash": 16,
-    "Au1rxx/free-vpn-subscriptions": 838,
-    "awesome-vpn/awesome-vpn": 17,
+    "Au1rxx/free-vpn-subscriptions": 759,
+    "awesome-vpn/awesome-vpn": 19,
     "vxiaov/free_proxies": 28,
-    "ermaozi/get_subscribe": 326,
-    "anaer/Sub": 2390,
+    "ermaozi/get_subscribe": 331,
+    "anaer/Sub": 2402,
     "ermaozi01/free_clash_vpn": 16,
     "peasoft/NoMoreWalls": 0,
     "NiceVPN123/NiceVPN": 3132,
@@ -28,15 +28,15 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1989,
-      "kept": 838
+      "received": 1991,
+      "kept": 759
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
       "received": 20,
-      "kept": 17
+      "kept": 19
     },
     {
       "name": "vxiaov/free_proxies",
@@ -49,15 +49,15 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 402,
-      "kept": 326
+      "received": 398,
+      "kept": 331
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
       "received": 2514,
-      "kept": 2390
+      "kept": 2402
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -70,7 +70,7 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 240,
+      "received": 241,
       "kept": 0
     },
     {
@@ -84,7 +84,7 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 242,
+      "received": 241,
       "kept": 0
     }
   ]
