@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-22T21:01:39.687572+00:00",
+  "generated_at": "2026-12-23T01:21:10.619694+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
   "usable_sources": 10,
   "kept_per_source": {
     "PuddinCat/BestClash": 16,
-    "Au1rxx/free-vpn-subscriptions": 883,
-    "awesome-vpn/awesome-vpn": 16,
+    "Au1rxx/free-vpn-subscriptions": 838,
+    "awesome-vpn/awesome-vpn": 17,
     "vxiaov/free_proxies": 28,
-    "ermaozi/get_subscribe": 374,
-    "anaer/Sub": 1777,
+    "ermaozi/get_subscribe": 398,
+    "anaer/Sub": 1776,
     "ermaozi01/free_clash_vpn": 18,
-    "peasoft/NoMoreWalls": 29,
+    "peasoft/NoMoreWalls": 7,
     "NiceVPN123/NiceVPN": 3131,
     "chengaopan/AutoMergePublicNodes": 0
   },
@@ -29,14 +29,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
       "received": 1995,
-      "kept": 883
+      "kept": 838
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
       "received": 24,
-      "kept": 16
+      "kept": 17
     },
     {
       "name": "vxiaov/free_proxies",
@@ -49,15 +49,15 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 452,
-      "kept": 374
+      "received": 469,
+      "kept": 398
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
       "received": 1796,
-      "kept": 1777
+      "kept": 1776
     },
     {
       "name": "ermaozi01/free_clash_vpn",
@@ -70,8 +70,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 266,
-      "kept": 29
+      "received": 240,
+      "kept": 7
     },
     {
       "name": "NiceVPN123/NiceVPN",
