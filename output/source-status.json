@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T20:14:58.072633+00:00",
+  "generated_at": "2026-12-25T00:17:38.358177+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
   "usable_sources": 10,
   "kept_per_source": {
     "PuddinCat/BestClash": 16,
-    "Au1rxx/free-vpn-subscriptions": 908,
-    "awesome-vpn/awesome-vpn": 45,
+    "Au1rxx/free-vpn-subscriptions": 947,
+    "awesome-vpn/awesome-vpn": 47,
     "vxiaov/free_proxies": 28,
     "ermaozi/get_subscribe": 336,
-    "anaer/Sub": 2359,
+    "anaer/Sub": 2349,
     "ermaozi01/free_clash_vpn": 15,
     "peasoft/NoMoreWalls": 23,
     "NiceVPN123/NiceVPN": 3131,
@@ -28,15 +28,15 @@
       "name": "Au1rxx/free-vpn-subscriptions",
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
-      "received": 1993,
-      "kept": 908
+      "received": 1991,
+      "kept": 947
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
       "received": 48,
-      "kept": 45
+      "kept": 47
     },
     {
       "name": "vxiaov/free_proxies",
@@ -57,7 +57,7 @@
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
       "received": 2464,
-      "kept": 2359
+      "kept": 2349
     },
     {
       "name": "ermaozi01/free_clash_vpn",
