@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-26T20:36:35.095351+00:00",
+  "generated_at": "2026-12-27T00:03:19.921735+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
   "usable_sources": 10,
   "kept_per_source": {
     "PuddinCat/BestClash": 16,
-    "Au1rxx/free-vpn-subscriptions": 969,
-    "awesome-vpn/awesome-vpn": 38,
+    "Au1rxx/free-vpn-subscriptions": 973,
+    "awesome-vpn/awesome-vpn": 39,
     "vxiaov/free_proxies": 28,
-    "ermaozi/get_subscribe": 506,
+    "ermaozi/get_subscribe": 499,
     "anaer/Sub": 257,
     "ermaozi01/free_clash_vpn": 20,
-    "peasoft/NoMoreWalls": 1,
+    "peasoft/NoMoreWalls": 9,
     "NiceVPN123/NiceVPN": 3154,
-    "chengaopan/AutoMergePublicNodes": 7
+    "chengaopan/AutoMergePublicNodes": 3
   },
   "sources": [
     {
@@ -29,14 +29,14 @@
       "url": "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
       "ok": true,
       "received": 1994,
-      "kept": 969
+      "kept": 973
     },
     {
       "name": "awesome-vpn/awesome-vpn",
       "url": "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml",
       "ok": true,
       "received": 46,
-      "kept": 38
+      "kept": 39
     },
     {
       "name": "vxiaov/free_proxies",
@@ -50,7 +50,7 @@
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
       "received": 554,
-      "kept": 506
+      "kept": 499
     },
     {
       "name": "anaer/Sub",
@@ -70,8 +70,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 56,
-      "kept": 1
+      "received": 220,
+      "kept": 9
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -84,8 +84,8 @@
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 225,
-      "kept": 7
+      "received": 210,
+      "kept": 3
     }
   ]
 }
