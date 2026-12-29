@@ -157,11 +157,11 @@ proxies:
   servername: www.microsoft.com
   sni: www.microsoft.com
   skip-cert-verify: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '12242'
-  port: 10099
-  server: 115.161.136.145
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
   type: ss
 - name: AL 1 → tg@nicevpn123
   server: 31.171.153.181
@@ -248,11 +248,11 @@ proxies:
   servername: www.microsoft.com
   sni: www.microsoft.com
   skip-cert-verify: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1394...
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.201
+- cipher: aes-256-gcm
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.104
   type: ss
 - name: AL 2 → tg@nicevpn123
   server: 31.171.153.178
@@ -329,21 +329,12 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #2'
-  network: ws
-  port: 80
-  server: 47.86.198.75
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.201
+  type: ss
 - name: AO 1 → tg@nicevpn123
   server: us.sptnk.space
   port: 57456
@@ -415,14 +406,17 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: '🇮🇳 印度 | IND #1'
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  port: 55619
-  server: 152.175.12.244
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹 意大利 | ITA 11
+  port: 11371
+  server: 202.50.253.78
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: AO 2 → tg@nicevpn123
   server: 104.167.197.23
   port: 57456
@@ -512,15 +506,17 @@ proxies:
       Host: itunes.apple.com
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 8
-  port: 1270
-  server: 185.164.175.80
+  name: '🇮🇹 意大利 | ITA #10'
+  network: tcp
+  port: 11371
+  server: 202.50.253.87
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - name: AR 1 → tg@nicevpn123
   server: 170.80.111.6
   port: 989
@@ -597,15 +593,19 @@ proxies:
   auth-str: dongtaiwang.com
 - alterId: 0
   cipher: auto
-  name: 🇮🇹 意大利 | ITA 10
-  port: 11371
-  server: 202.50.253.87
-  servername: xmfhlpy.com
+  name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 80
+  server: 47.86.198.75
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - name: AR 2 → tg@nicevpn123
   server: 138.186.142.4
   port: 989
@@ -681,17 +681,14 @@ proxies:
   sni: px.ads.linkedin.com
   skip-cert-verify: true
   client-fingerprint: chrome
-- alterId: 0
-  cipher: auto
-  name: 🇮🇹 意大利 | ITA 11
-  port: 11371
-  server: 202.50.253.78
-  servername: xmfhlpy.com
+- name: '🇮🇳 印度 | IND #1'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: AR 3 → tg@nicevpn123
   server: 170.80.111.5
   port: 989
@@ -762,6 +759,17 @@ proxies:
   sni: images.ctfassets.net
   skip-cert-verify: true
   client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: 🇮🇹 意大利 | ITA 8
+  port: 1270
+  server: 185.164.175.80
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: AR 4 → tg@nicevpn123
   server: 190.103.176.29
   port: 989
@@ -4981,20 +4989,6 @@ proxies:
   port: 19999
   server: 79.127.184.118
   type: ss
-- name: 中国 002
-  type: vmess
-  network: ws
-  server: 45.199.138.185
-  port: 31000
-  uuid: 078eb24d-8d1d-4fbd-b914-ee58a897a35e
-  skip-cert-verify: true
-  tls: true
-  alterId: 64
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.15697065.xyz
-    path: /path/1704363182493
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -5015,28 +5009,28 @@ proxy-groups:
   - VMESS-未知>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-547.rtxconfigz.shop:8080
   - '防范境外势力渗透 #1'
   - 美国 002
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
   - AL 1 → tg@nicevpn123
   - nl|f92b|puddincat07@Telegram
   - '🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] #2'
   - VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443
   - '防范境外势力渗透 #2'
   - 美国 003
-  - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
   - AL 2 → tg@nicevpn123
   - nl|2d27|puddincat07@Telegram
   - '🇺🇸 United States [TG] #2'
   - SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990
   - '防范境外势力渗透 #3'
   - 其他 001
-  - '🇭🇰 香港 | HKG #2'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394...
   - AO 1 → tg@nicevpn123
   - nl|8e6f|puddincat07@Telegram
   - 🇺🇸 United States/New York [TG]
   - SS-英国-NF解锁自制剧-ChatGPT-TikTok-146.19.49.251:443
   - '防范境外势力渗透 #4'
   - 其他 002
-  - '🇮🇳 印度 | IND #1'
+  - 🇮🇹 意大利 | ITA 11
   - AO 2 → tg@nicevpn123
   - nl|bc46|puddincat07@Telegram
   - 🇨🇦 Canada/Montreal [TG]
@@ -5044,7 +5038,7 @@ proxy-groups:
   - '防范境外势力渗透 #5'
   - 美国 004
   - 🇺🇸_US_美国_IPV4
-  - 🇮🇹 意大利 | ITA 8
+  - '🇮🇹 意大利 | ITA #10'
   - AR 1 → tg@nicevpn123
   - nl|6a01|puddincat07@Telegram
   - 🇺🇸 United States/Seattle [GH:Pawdroid/Free-servers]
@@ -5052,7 +5046,7 @@ proxy-groups:
   - '防范境外势力渗透 #6'
   - 其他 003
   - 🇺🇸_US_美国_IPV4 (2)
-  - 🇮🇹 意大利 | ITA 10
+  - '🇭🇰 香港 | HKG #2'
   - AR 2 → tg@nicevpn123
   - nl|1cc0|puddincat07@Telegram
   - 🇺🇸 United States/Chicago [GH:SoliSpirit/v2ray-configs]
@@ -5060,7 +5054,7 @@ proxy-groups:
   - '防范境外势力渗透 #7'
   - 其他 006
   - 🇹🇼_TW_台湾_IPV4
-  - 🇮🇹 意大利 | ITA 11
+  - '🇮🇳 印度 | IND #1'
   - AR 3 → tg@nicevpn123
   - nl|468f|puddincat07@Telegram
   - 🇺🇸 United States/New York [GH:Mahdi0024/ProxyCollector]
@@ -5068,6 +5062,7 @@ proxy-groups:
   - '防范境外势力渗透 #8'
   - 澳大利亚 001
   - 🇭🇰_HK_香港_IPV4
+  - 🇮🇹 意大利 | ITA 8
   - AR 4 → tg@nicevpn123
   - nl|5013|puddincat07@Telegram
   - shadowsocks-2175252826
@@ -5441,7 +5436,6 @@ proxy-groups:
   - LV 1 → tg@nicevpn123
   - vless-2096718618
   - '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
-  - 中国 002
 - name: AUTO-HY2
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -5530,7 +5524,7 @@ proxy-groups:
   - '防范境外势力渗透 #1'
   - 美国 002
   - 🇫🇷_FR_法国_IPV6
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
   - AL 1 → tg@nicevpn123
   - nl|f92b|puddincat07@Telegram
   - hysteria2-1832880265
@@ -5539,7 +5533,7 @@ proxy-groups:
   - '防范境外势力渗透 #2'
   - 美国 003
   - 🇫🇷_FR_法国_IPV6 (2)
-  - 🇳🇱[www.v2nodes.com] ss-NL-1394...
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
   - AL 2 → tg@nicevpn123
   - nl|2d27|puddincat07@Telegram
   - hysteria2-1828373224
@@ -5548,7 +5542,7 @@ proxy-groups:
   - '防范境外势力渗透 #3'
   - 其他 001
   - 🇫🇷_FR_法国_IPV6 (3)
-  - '🇭🇰 香港 | HKG #2'
+  - 🇳🇱[www.v2nodes.com] ss-NL-1394...
   - AO 1 → tg@nicevpn123
   - nl|8e6f|puddincat07@Telegram
   - hysteria2-2074642019
@@ -5557,7 +5551,7 @@ proxy-groups:
   - '防范境外势力渗透 #4'
   - 其他 002
   - 🇫🇷_FR_法国_IPV6 (4)
-  - '🇮🇳 印度 | IND #1'
+  - 🇮🇹 意大利 | ITA 11
   - AO 2 → tg@nicevpn123
   - nl|bc46|puddincat07@Telegram
   - hysteria2-1827145601
@@ -5566,7 +5560,7 @@ proxy-groups:
   - '防范境外势力渗透 #5'
   - 美国 004
   - 🇺🇸_US_美国_IPV4
-  - 🇮🇹 意大利 | ITA 8
+  - '🇮🇹 意大利 | ITA #10'
   - AR 1 → tg@nicevpn123
   - nl|6a01|puddincat07@Telegram
   - hysteria2-2073302088
@@ -5575,7 +5569,7 @@ proxy-groups:
   - '防范境外势力渗透 #6'
   - 其他 003
   - 🇺🇸_US_美国_IPV4 (2)
-  - 🇮🇹 意大利 | ITA 10
+  - '🇭🇰 香港 | HKG #2'
   - AR 2 → tg@nicevpn123
   - nl|1cc0|puddincat07@Telegram
   - hysteria2-1929366684
@@ -5584,7 +5578,7 @@ proxy-groups:
   - '防范境外势力渗透 #7'
   - 其他 006
   - 🇹🇼_TW_台湾_IPV4
-  - 🇮🇹 意大利 | ITA 11
+  - '🇮🇳 印度 | IND #1'
   - AR 3 → tg@nicevpn123
   - nl|468f|puddincat07@Telegram
   - hysteria2-1853331617
@@ -5593,6 +5587,7 @@ proxy-groups:
   - '防范境外势力渗透 #8'
   - 澳大利亚 001
   - 🇭🇰_HK_香港_IPV4
+  - 🇮🇹 意大利 | ITA 8
   - AR 4 → tg@nicevpn123
   - nl|5013|puddincat07@Telegram
   - shadowsocks-2175252826
@@ -6013,7 +6008,6 @@ proxy-groups:
   - LV 1 → tg@nicevpn123
   - vless-2096718618
   - '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
-  - 中国 002
 rules:
 - GEOIP,LAN,DIRECT
 - GEOIP,CN,DIRECT
