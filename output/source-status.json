@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:29:49.522833+00:00",
+  "generated_at": "2026-12-30T12:09:43.720348+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
@@ -12,9 +12,9 @@
     "ermaozi/get_subscribe": 543,
     "anaer/Sub": 1208,
     "ermaozi01/free_clash_vpn": 22,
-    "peasoft/NoMoreWalls": 0,
+    "peasoft/NoMoreWalls": 8,
     "NiceVPN123/NiceVPN": 3157,
-    "chengaopan/AutoMergePublicNodes": 0
+    "chengaopan/AutoMergePublicNodes": 7
   },
   "sources": [
     {
@@ -70,8 +70,8 @@
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 189,
-      "kept": 0
+      "received": 185,
+      "kept": 8
     },
     {
       "name": "NiceVPN123/NiceVPN",
@@ -85,7 +85,7 @@
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
       "received": 189,
-      "kept": 0
+      "kept": 7
     }
   ]
 }
