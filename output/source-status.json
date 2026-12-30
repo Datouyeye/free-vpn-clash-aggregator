@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:09:43.720348+00:00",
+  "generated_at": "2026-12-30T19:28:07.284590+00:00",
   "proxy_count": 500,
   "max_nodes": 500,
   "mode": "interleave",
@@ -9,12 +9,12 @@
     "Au1rxx/free-vpn-subscriptions": 1042,
     "awesome-vpn/awesome-vpn": 13,
     "vxiaov/free_proxies": 28,
-    "ermaozi/get_subscribe": 543,
-    "anaer/Sub": 1208,
-    "ermaozi01/free_clash_vpn": 22,
-    "peasoft/NoMoreWalls": 8,
-    "NiceVPN123/NiceVPN": 3157,
-    "chengaopan/AutoMergePublicNodes": 7
+    "ermaozi/get_subscribe": 559,
+    "anaer/Sub": 1793,
+    "ermaozi01/free_clash_vpn": 20,
+    "peasoft/NoMoreWalls": 3,
+    "NiceVPN123/NiceVPN": 3156,
+    "chengaopan/AutoMergePublicNodes": 1
   },
   "sources": [
     {
@@ -49,43 +49,43 @@
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
       "ok": true,
-      "received": 576,
-      "kept": 543
+      "received": 589,
+      "kept": 559
     },
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
       "ok": true,
-      "received": 1223,
-      "kept": 1208
+      "received": 1901,
+      "kept": 1793
     },
     {
       "name": "ermaozi01/free_clash_vpn",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
       "ok": true,
       "received": 30,
-      "kept": 22
+      "kept": 20
     },
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
       "ok": true,
-      "received": 185,
-      "kept": 8
+      "received": 171,
+      "kept": 3
     },
     {
       "name": "NiceVPN123/NiceVPN",
       "url": "https://raw.githubusercontent.com/NiceVPN123/NiceVPN/main/Clash.yaml",
       "ok": true,
       "received": 3646,
-      "kept": 3157
+      "kept": 3156
     },
     {
       "name": "chengaopan/AutoMergePublicNodes",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
       "ok": true,
-      "received": 189,
-      "kept": 7
+      "received": 165,
+      "kept": 1
     }
   ]
 }
