@@ -44,7 +44,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 巴西 001
+- name: 巴西 003
   type: vmess
   network: ws
   server: 188.114.97.6
@@ -156,13 +156,12 @@ proxies:
   servername: www.microsoft.com
   sni: www.microsoft.com
   skip-cert-verify: true
-- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
-  password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- cipher: aes-256-gcm
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.18
+  type: ss
 - name: AL 1 → tg@nicevpn123
   server: 31.171.153.181
   port: 989
@@ -248,13 +247,12 @@ proxies:
   servername: www.microsoft.com
   sni: www.microsoft.com
   skip-cert-verify: true
-- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
 - name: AL 2 → tg@nicevpn123
   server: 31.171.153.178
   port: 989
@@ -336,6 +334,12 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
 - name: AO 1 → tg@nicevpn123
   server: us.sptnk.space
   port: 57456
@@ -413,6 +417,13 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: AO 2 → tg@nicevpn123
   server: 104.167.197.23
   port: 57456
@@ -468,17 +479,17 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 美国 006
-  type: vless
-  network: ws
-  server: 104.18.109.147
-  port: 2052
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  tls: false
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
+- name: 美国 010
+  type: vmess
+  network: tcp
+  server: 173.232.201.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  delay: 2618
 - type: vless
   name: 🇺🇸_US_美国_IPV4
   server: 172.235.32.253
@@ -497,6 +508,13 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
+- name: 🇧🇪[www.v2nodes.com] trojan-BE-...
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: AR 1 → tg@nicevpn123
   server: 170.80.111.6
   port: 989
@@ -545,21 +563,19 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 英国 001
-  type: vless
-  network: xhttp
-  server: es1.efv.me
-  port: 443
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  servername: es1.efv.me
-  skip-cert-verify: false
-  tls: true
-  client-fingerprint: chrome
-  encryption: none
+- name: 美国 011
+  type: vmess
+  network: ws
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: es1.efv.me
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+    path: /
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (2)
   server: 137.175.82.42
@@ -574,6 +590,13 @@ proxies:
   up: '20'
   down: '20'
   auth-str: dongtaiwang.com
+- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: AR 2 → tg@nicevpn123
   server: 138.186.142.4
   port: 989
@@ -629,21 +652,20 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 巴西 003
+- name: 美国 012
   type: vmess
   network: ws
-  server: 186.240.149.219
-  port: 80
-  uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
+  server: 204.28.128.85
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   skip-cert-verify: true
-  tls: false
-  udp: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: smarty.co.uk.elsherif123.online
-    path: /vmess
+      Host: avgobeat.org
+    path: /linkvws
 - type: anytls
   name: 🇹🇼_TW_台湾_IPV4
   server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -654,6 +676,13 @@ proxies:
   sni: px.ads.linkedin.com
   skip-cert-verify: true
   client-fingerprint: chrome
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: AR 3 → tg@nicevpn123
   server: 170.80.111.5
   port: 989
@@ -702,19 +731,19 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 俄罗斯 001
+- name: 比利时 001
   type: vmess
-  network: tcp
-  server: 185.164.175.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  udp: true
+  network: ws
+  server: 57.128.164.21
+  port: 80
+  uuid: 256889bd-87f7-4cb5-8842-c4fe42a11829
+  skip-cert-verify: true
   alterId: 0
   cipher: auto
-  xudp: true
+  ws-opts:
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560
 - type: anytls
   name: 🇭🇰_HK_香港_IPV4
   server: 5641sdds.df6h451rh.xin
@@ -725,6 +754,13 @@ proxies:
   sni: images.ctfassets.net
   skip-cert-verify: true
   client-fingerprint: chrome
+- cipher: chacha20-ietf-poly1305
+  name: ❓Other_1|3.4MB/s
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: 130.78.27.172
+  type: ss
+  udp: true
 - name: AR 4 → tg@nicevpn123
   server: 190.103.176.29
   port: 989
@@ -784,23 +820,20 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 美国 011
-  type: vless
+- name: 美国 013
+  type: vmess
   network: ws
-  server: 104.24.242.168
+  server: 172.67.156.116
   port: 443
-  uuid: 7cfed3f6-64a9-4047-b361-e8f46a3e0480
-  servername: cf.volvo.de5.net
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  skip-cert-verify: true
   tls: true
-  udp: true
-  client-fingerprint: chrome
-  xudp: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: cf.volvo.de5.net
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
-    path: /?ed=2048
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
 - type: anytls
   name: 🇹🇼_TW_台湾_IPV4 (2)
   server: rtifgjdr.df6h451rh.xin
@@ -810,6 +843,16 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
+- alterId: 1
+  cipher: auto
+  name: 🇯🇵JP_3|3.8MB/s
+  port: 444
+  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
 - name: AR 5 → tg@nicevpn123
   server: 190.103.179.23
   port: 989
@@ -860,22 +903,19 @@ proxies:
   sni: bing.com
   type: hysteria
   up: 11 Mbps
-- name: 德国 002
-  type: vless
-  network: http
-  server: f96eb7fd66d4.salzivo.ir
-  port: 5549
-  uuid: da0aefed-1166-4013-b855-8f3ff16729ca
-  tls: false
-  udp: true
-  encryption: mlkem768x25519plus.native.0rtt.JBAnrhgv9i6yGHIxvWeqZ1a_Z46vVN7pYiRxRfkeC1M
-  http-opts:
+- name: 美国 014
+  type: vmess
+  network: ws
+  server: 104.17.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
     headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
 - type: anytls
   name: 🇭🇰_HK_香港_IPV4 (2)
   server: ibsdsf.df6h451rh.xin
@@ -885,6 +925,16 @@ proxies:
   servername: docs.microsoft.com
   sni: docs.microsoft.com
   skip-cert-verify: true
+- alterId: 1
+  cipher: auto
+  name: 🇯🇵JP_4|4.8MB/s
+  port: 21581
+  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
 - name: AT 1 → tg@nicevpn123
   server: 192.36.27.116
   port: 989
@@ -930,19 +980,19 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: 俄罗斯 002
-  type: vless
-  network: xhttp
-  server: 185.72.146.239
-  port: 443
-  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
-  servername: api-bl.data-media-social.org
-  tls: true
-  udp: true
-  client-fingerprint: firefox
-  xhttp-opts:
-    mode: auto
-    path: /data/d1a6ca
+- name: 巴西 004
+  type: vmess
+  network: ws
+  server: 188.114.99.137
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (3)
   server: 137.175.82.41
@@ -1002,19 +1052,19 @@ proxies:
   sni: 91.211.27.231
   tls: false
   type: hysteria2
-- name: 瑞典 001
-  type: vless
+- name: 美国 015
+  type: vmess
   network: ws
-  server: joyfuller-altruists.quick-cdn.net
+  server: cf.0sm.com
   port: 443
-  uuid: e6eb0be3-3573-4d02-b940-72f4d3b11830
-  servername: joyfuller-altruists.quick-cdn.net
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  skip-cert-verify: true
   tls: true
-  udp: true
-  client-fingerprint: chrome
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: joyfuller-altruists.quick-cdn.net
+      Host: vmess.lbw666.dpdns.org
     path: /ws
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (4)
@@ -1074,20 +1124,19 @@ proxies:
   sni: us3.lumacache.com
   tls: false
   type: hysteria2
-- name: 美国 012
-  type: vless
+- name: 法国 002
+  type: vmess
   network: ws
-  server: ridding-dreary.video-streams.org
-  port: 443
-  uuid: e6eb0be3-3573-4d02-b940-72f4d3b11830
-  servername: ridding-dreary.video-streams.org
-  tls: true
-  udp: true
-  client-fingerprint: chrome
+  server: 145.239.55.210
+  port: 80
+  uuid: 9315d5cd-56fd-40c9-83c8-d5a26aaded8f
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: ridding-dreary.video-streams.org
-    path: /ws
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+    path: /
 - type: hysteria
   name: 🇺🇸_US_美国_IPV4 (5)
   server: 38.6.222.131
@@ -1146,20 +1195,19 @@ proxies:
   sni: kz2.lumacache.com
   tls: false
   type: hysteria2
-- name: 伊朗 002
-  type: vless
+- name: 日本 002
+  type: vmess
   network: ws
-  server: 31.56.197.165
-  port: 443
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  servername: shazam.wbciran.com
-  tls: true
-  udp: true
-  client-fingerprint: chrome
+  server: 8.211.163.140
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: shazam.wbciran.com
-    path: /usiHjIz
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   server: www.shopify.com
@@ -1226,20 +1274,19 @@ proxies:
   sni: iosapps.itunes.apple.com
   tls: false
   type: hysteria2
-- name: 美国 013
-  type: vless
+- name: 美国 016
+  type: vmess
   network: ws
-  server: sg-edge-01.pages.dev
-  port: 2053
-  uuid: 0d816ecc-f404-4717-84ff-2fc551012c09
-  servername: sg-edge-01.pages.dev
-  tls: true
-  udp: true
-  client-fingerprint: chrome
+  server: 47.86.198.75
+  port: 80
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: sg-edge-01.pages.dev
-    path: /?ed=2048
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - type: hysteria
   name: 🇫🇷_FR_法国_IPV4
   server: 62.210.124.132
@@ -1293,19 +1340,20 @@ proxies:
   sni: dl.shayanshopsoftnew.ir
   tls: false
   type: hysteria2
-- name: 英国 002
-  type: vless
-  network: grpc
-  server: 31.76.109.227
+- name: 捷克 001
+  type: vmess
+  network: ws
+  server: lu1.gogogoo.cyou
   port: 443
-  uuid: 1c080f73-0f4b-4539-bf6b-e0ce97347cbf
-  servername: node3.gleb.space
+  uuid: db5d1aa3-908b-44d1-be0a-4e6a8d4e4cda
+  skip-cert-verify: true
   tls: true
-  udp: true
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: sync.v1.Events
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: lu1.gogogoo.cyou
+    path: /go
 - type: vless
   name: 🇺🇸_US_美国_IPV4 (6)
   server: 172.236.241.130
@@ -1368,19 +1416,19 @@ proxies:
   sni: 31.76.27.151
   tls: false
   type: hysteria2
-- name: 荷兰 003
-  type: vless
-  network: xhttp
-  server: 45.142.44.227
-  port: 443
-  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
-  servername: api-bl.data-media-social.org
-  tls: true
-  udp: true
-  client-fingerprint: firefox
-  xhttp-opts:
-    mode: auto
-    path: /data/d1a6ca
+- name: 美国 017
+  type: vmess
+  network: ws
+  server: hk80.sanfen001.pics
+  port: 80
+  uuid: 506d93ec-ffdb-41cd-bbc3-367039c4b18f
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: hk80.sanfen001.pics
+    path: /zh-cn/
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   server: 188.114.99.137
@@ -1437,20 +1485,20 @@ proxies:
   sni: fiproxy1.lockdwn.com
   tls: false
   type: hysteria2
-- name: 美国 014
-  type: vless
+- name: 日本 003
+  type: vmess
   network: ws
-  server: 104.21.70.21
+  server: fullaccesstojapannetsubnode1.azurewebsites.net
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  servername: jp3.yohototo.top
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  skip-cert-verify: true
   tls: true
-  udp: true
-  client-fingerprint: edge
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: jp3.yohototo.top
-    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+      Host: fullaccesstojapannetsubnode1.azurewebsites.net
+    path: /ws
 - type: vmess
   name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   server: 172.67.190.164
@@ -1514,19 +1562,16 @@ proxies:
   sni: dash.mahdighofran.xyz
   tls: false
   type: hysteria2
-- name: 中国 001
-  type: vless
-  network: tcp
-  server: prem-n1.go-cdn.dev
-  port: 34038
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-  servername: prem.pythoncdn.com
+- name: 英国 001
+  type: vmess
+  network: h2
+  server: 51.15.119.36
+  port: 443
+  uuid: 05b6b25b-bb5d-4dcd-9710-31e374ffa584
   skip-cert-verify: true
   tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  alterId: 64
+  cipher: auto
 - type: anytls
   name: 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   server: sdf65h46wr.df6h451rh.xin
@@ -1584,21 +1629,20 @@ proxies:
   sni: www.lovelive-anime.jp
   tls: false
   type: hysteria2
-- name: 美国 015
-  type: vless
+- name: 美国 018
+  type: vmess
   network: ws
-  server: 129.150.32.12
-  port: 20499
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  server: cf-lt.sharecentre.online
+  port: 443
+  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
   skip-cert-verify: true
-  tls: false
-  udp: true
-  tfo: false
+  tls: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: 129.150.32.12
-    path: /
-    v2ray-http-upgrade: false
+      Host: cf-lt.sharecentre.online
+    path: /shirker
 - name: BG 1 → tg@nicevpn123
   server: 147.78.140.30
   port: 443
@@ -1653,19 +1697,20 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: 中国 002
-  type: trojan
+- name: 美国 019
+  type: vmess
   network: ws
-  server: zhilegelian444.bpca2026.top
+  server: jp-oracle-s.sharecentre.online
   port: 443
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
   skip-cert-verify: true
-  udp: true
-  sni: zhilegelian444.bpca2026.top
+  tls: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
+      Host: jp-oracle-s.sharecentre.online
+    path: /shirker
 - name: BG 10 → tg@nicevpn123
   server: 147.78.140.30
   port: 443
@@ -1721,23 +1766,20 @@ proxies:
   sni: nl.nobelchat.ru
   tls: false
   type: hysteria2
-- name: 美国 016
-  type: vless
+- name: 美国 020
+  type: vmess
   network: ws
-  server: 151.101.1.242
+  server: news.microsoft.com
   port: 443
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
-  servername: anecdotal-part.video-streams.org
+  uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
   skip-cert-verify: true
   tls: true
-  udp: true
-  tfo: false
-  client-fingerprint: firefox
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: anecdotal-part.video-streams.org
-    path: /ws
-    v2ray-http-upgrade: false
+      Host: news.microsoft.com
+    path: /share
 - name: BG 11 → tg@nicevpn123
   server: 147.78.140.30
   port: 443
@@ -1787,20 +1829,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 英国 003
+- name: 伯利兹 001
   type: vmess
   network: ws
-  server: frankfurt.faforex.eu.org
-  port: 23451
-  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
-  tls: false
-  udp: true
+  server: 203.30.188.120
+  port: 443
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-new03.daluquan.top
-    path: /itdog?ed=2560
+      Host: opfr1.v2rayfree1.xyz
+    path: /IYKLD53M
 - name: BG 12 → tg@nicevpn123
   server: 147.78.140.231
   port: 443
@@ -1839,20 +1881,20 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 美国 017
+- name: 伯利兹 002
   type: vmess
   network: ws
-  server: shhh001.oraclenat.cc
-  port: 23451
-  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
-  tls: false
-  udp: true
+  server: 203.30.188.190
+  port: 443
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: shhh001.oraclenat.cc
-    path: /
+      Host: lg10.cfcdn1.xyz
+    path: /A2DJOPFT
 - name: BG 13 → tg@nicevpn123
   server: 147.78.140.68
   port: 443
@@ -1901,20 +1943,20 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 美国 018
+- name: 伯利兹 003
   type: vmess
   network: ws
-  server: visa.com
+  server: 203.30.190.192
   port: 443
-  uuid: 402d0617-2cc5-4f15-98b3-285e399abb70
-  tls: false
-  udp: true
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: go.daluquan.top
-    path: /
+      Host: lg10.cfcdn1.xyz
+    path: /A2DJOPFT
 - name: BG 14 → tg@nicevpn123
   server: 213.183.63.69
   port: 9027
@@ -1954,20 +1996,20 @@ proxies:
   sni: la.freeguard.org
   tls: false
   type: hysteria2
-- name: 其他 011
+- name: 美国 021
   type: vmess
   network: ws
-  server: westsg2-ddns.oraclenat.cc
-  port: 23452
-  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
-  tls: false
-  udp: true
+  server: surongwei.eu.org
+  port: 443
+  uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: westsg2-ddns.oraclenat.cc
-    path: /
+      Host: surongwei.eu.org
+    path: /reffs7y26g0ua
 - name: BG 15 → tg@nicevpn123
   server: 213.183.63.69
   port: 9020
@@ -2007,18 +2049,19 @@ proxies:
   sni: ma2.freeguard.org
   tls: false
   type: hysteria2
-- name: 其他 012
-  type: vless
+- name: 美国 022
+  type: vmess
   network: ws
-  server: ccy.colacloud.free.hr
-  port: 2095
-  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
-  tls: false
-  udp: true
+  server: 997946b4-2642-ea3f-7b88-bda61300c226.cnnic.rip
+  port: 80
+  uuid: d761c5e4-8af1-4be8-8b20-af82fff30af2
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: aurt.colacloud.free.hr
-    path: /xxxzzz
+      Host: tms.dingtalk.com
+    path: /
 - name: BG 16 → tg@nicevpn123
   server: 213.183.63.69
   port: 9025
@@ -2041,20 +2084,20 @@ proxies:
   sni: dal3.freeguard.org
   tls: false
   type: hysteria2
-- name: 美国 019
+- name: 美国 023
   type: vmess
   network: ws
-  server: jp2.1vpn.sbs
-  port: 80
-  uuid: df4a2a93-6717-4f90-9856-36d7a44639cc
-  tls: false
-  udp: true
+  server: 141.193.213.10
+  port: 443
+  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+  skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: jp2.1vpn.sbs
-    path: /kiulujunuqs
+      Host: fr1.trump2023.org
+    path: /9JZFDTKE
 - name: BG 17 → tg@nicevpn123
   server: 213.183.63.69
   port: 9073
@@ -2078,18 +2121,19 @@ proxies:
   sni: cn2-1.biuioi.eu.org
   tls: false
   type: hysteria2
-- name: 其他 013
-  type: vless
+- name: 美国 024
+  type: vmess
   network: ws
-  server: ccy.colacloud.free.hr
-  port: 2086
-  uuid: cad177f1-8ec2-4fa1-acde-ef3560effef1
-  tls: false
-  udp: true
+  server: 162.159.135.42
+  port: 80
+  uuid: 8b6dd709-4d4e-4b92-f542-54a676efbfe4
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
   ws-opts:
     headers:
-      Host: caaa.colacloud.free.hr
-    path: /xxxzzz
+      Host: la.awsbest.com
+    path: /shares
 - name: BG 18 → tg@nicevpn123
   server: 213.183.63.69
   port: 9019
@@ -2114,22 +2158,20 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: 其他 016
+- name: 美国 025
   type: vmess
   network: ws
-  server: vwt-sb.nfjbill.us.kg
-  port: 443
-  uuid: 4bcf71d2-2c2a-4dd0-9fce-f8db504156c3
-  skip-cert-verify: false
+  server: 172.67.141.197
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  skip-cert-verify: true
   tls: true
-  tfo: false
   alterId: 0
   cipher: auto
-  client-fingerprint: chrome
   ws-opts:
     headers:
-      Host: vwt-sb.nfjbill.us.kg
-    path: /4bcf71d2-2c2a-4dd0-9fce-f8db504156c3
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: BG 19 → tg@nicevpn123
   server: 213.183.63.69
   port: 9029
@@ -2154,19 +2196,20 @@ proxies:
   sni: eu1.px.enzonic.com
   tls: false
   type: hysteria2
-- name: 美国 028
+- name: 美国 026
   type: vmess
   network: ws
-  server: 47.86.198.75
-  port: 80
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  server: 172.67.200.107
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: BG 3 → tg@nicevpn123
   server: 147.78.140.68
   port: 443
@@ -2199,7 +2242,7 @@ proxies:
   sni: api.push.apple.com
   tls: false
   type: hysteria2
-- name: 美国 029
+- name: 美国 027
   type: vmess
   network: ws
   server: 173.245.49.10
@@ -2212,7 +2255,7 @@ proxies:
   ws-opts:
     headers:
       Host: us-171-78.shoptunnel.live
-    path: /
+    path: /8cda48b3
 - name: BG 5 → tg@nicevpn123
   server: 147.78.140.231
   port: 443
@@ -2245,20 +2288,20 @@ proxies:
   sni: hy2.aspidnet.xyz
   tls: false
   type: hysteria2
-- name: 捷克 001
+- name: 美国 028
   type: vmess
   network: ws
-  server: lu1.gogogoo.cyou
-  port: 443
-  uuid: db5d1aa3-908b-44d1-be0a-4e6a8d4e4cda
+  server: 173.245.49.111
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lu1.gogogoo.cyou
-    path: /go
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: BG 7 → tg@nicevpn123
   server: 147.78.140.68
   port: 443
@@ -2291,19 +2334,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 030
+- name: 美国 029
   type: vmess
   network: ws
-  server: hk80.sanfen001.pics
-  port: 80
-  uuid: 506d93ec-ffdb-41cd-bbc3-367039c4b18f
+  server: 173.245.49.113
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: hk80.sanfen001.pics
-    path: /zh-cn/
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: BR 1 → tg@nicevpn123
   server: fell3.dogsvpn.top
   port: 7704
@@ -2328,20 +2372,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 日本 001
+- name: 美国 030
   type: vmess
   network: ws
-  server: fullaccesstojapannetsubnode1.azurewebsites.net
-  port: 443
-  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  server: 173.245.49.190
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: fullaccesstojapannetsubnode1.azurewebsites.net
-    path: /ws
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: CH 1 → tg@nicevpn123
   server: 64.110.64.80
   port: 11005
@@ -2366,16 +2410,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 英国 004
+- name: 美国 031
   type: vmess
-  network: h2
-  server: 51.15.119.36
-  port: 443
-  uuid: 05b6b25b-bb5d-4dcd-9710-31e374ffa584
+  network: ws
+  server: 173.245.49.23
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
   tls: true
-  alterId: 64
+  alterId: 0
   cipher: auto
+  ws-opts:
+    headers:
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: CH 2 → tg@nicevpn123
   server: 64.110.64.80
   port: 11007
@@ -2400,20 +2448,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 031
+- name: 美国 032
   type: vmess
   network: ws
-  server: cf-lt.sharecentre.online
-  port: 443
-  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+  server: 173.245.49.55
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: cf-lt.sharecentre.online
-    path: /shirker
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: CH 3 → tg@nicevpn123
   server: 64.110.64.80
   port: 11006
@@ -2438,20 +2486,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 032
+- name: 巴西 005
   type: vmess
   network: ws
-  server: jp-oracle-s.sharecentre.online
+  server: 188.114.99.10
   port: 443
-  uuid: 20e92881-5fb4-4b05-bc77-57929476dc69
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: jp-oracle-s.sharecentre.online
-    path: /shirker
+      Host: oplg1.zhujicn2.com
+    path: /5QNROSRV
 - name: CH 4 → tg@nicevpn123
   server: 64.110.64.80
   port: 11004
@@ -2479,17 +2527,17 @@ proxies:
 - name: 美国 033
   type: vmess
   network: ws
-  server: news.microsoft.com
+  server: 198.41.212.122
   port: 443
-  uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
+  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: news.microsoft.com
-    path: /share
+      Host: fr1.trump2023.org
+    path: /9JZFDTKE
 - name: CH 5 → tg@nicevpn123
   server: 64.110.64.80
   port: 11000
@@ -2517,17 +2565,17 @@ proxies:
 - name: 美国 034
   type: vmess
   network: ws
-  server: surongwei.eu.org
+  server: 66.235.200.22
   port: 443
-  uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: surongwei.eu.org
-    path: /reffs7y26g0ua
+      Host: lg10.cfcdn1.xyz
+    path: /A2DJOPFT
 - name: CY 1 → tg@nicevpn123
   server: 213.169.137.221
   port: 989
@@ -2552,20 +2600,19 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 伯利兹 001
+- name: 美国 035
   type: vmess
   network: ws
-  server: 203.30.190.192
-  port: 443
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  server: 172.67.199.34
+  port: 80
+  uuid: 6fea1649-425b-4092-bf53-29792152c925
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg10.cfcdn1.xyz
-    path: /A2DJOPFT
+      Host: us-lb.sshkit.org
+    path: /sshkit/fdfadsfa/63848bfe228fd/
 - name: EC 1 → tg@nicevpn123
   server: 179.49.5.114
   port: 989
@@ -2590,20 +2637,19 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 伯利兹 002
+- name: 美国 036
   type: vmess
   network: ws
-  server: 203.30.188.190
-  port: 443
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  server: 72.44.73.78
+  port: 8080
+  uuid: 77b37bd9-1aa6-4b67-935c-f46813b3597f
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg10.cfcdn1.xyz
-    path: /A2DJOPFT
+      Host: dm.toutiao.com
+    path: /XrayR
 - name: FI 1 → tg@nicevpn123
   server: 195.20.17.224
   port: 34282
@@ -2628,20 +2674,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 伯利兹 003
+- name: 美国 037
   type: vmess
   network: ws
-  server: 203.30.188.120
+  server: 198.41.203.6
   port: 443
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: opfr1.v2rayfree1.xyz
-    path: /IYKLD53M
+      Host: fr1.trump2023.org
+    path: /9JZFDTKE
 - name: FI 2 → tg@nicevpn123
   server: 95.217.181.48
   port: 443
@@ -2666,20 +2712,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 035
+- name: 美国 038
   type: vmess
   network: ws
-  server: 66.235.200.22
+  server: 162.159.135.42
   port: 443
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg10.cfcdn1.xyz
-    path: /A2DJOPFT
+      Host: opfr1.v2rayfree1.xyz
+    path: /IYKLD53M
 - name: IE 1 → tg@nicevpn123
   server: 54.155.61.41
   port: 22222
@@ -2705,20 +2751,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 036
+- name: 美国 039
   type: vmess
   network: ws
-  server: 198.41.212.122
+  server: 141.101.115.32
   port: 443
-  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: fr1.trump2023.org
-    path: /9JZFDTKE
+      Host: lg10.cfcdn1.xyz
+    path: /A2DJOPFT
 - name: IE 10 → tg@nicevpn123
   server: 52.209.230.191
   port: 22222
@@ -2744,10 +2790,10 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 巴西 005
+- name: 美国 040
   type: vmess
   network: ws
-  server: 188.114.99.10
+  server: 66.235.200.21
   port: 443
   uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   skip-cert-verify: true
@@ -2783,20 +2829,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 037
+- name: 美国 041
   type: vmess
   network: ws
-  server: 173.245.49.55
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 141.101.115.30
+  port: 443
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: lg1.trump2023.us
+    path: /ECTCJ0DF
 - name: IE 2 → tg@nicevpn123
   server: 54.72.213.33
   port: 22222
@@ -2822,20 +2868,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 038
+- name: 泰国 001
   type: vmess
   network: ws
-  server: 173.245.49.23
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: cacerts.digicert.com
+  port: 443
+  uuid: 12e08256-da5d-4b1c-aeca-8c973ccceef8
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: gcssg.sylu.cyou
+    path: /Falling42gcssgnode
 - name: IE 3 → tg@nicevpn123
   server: 34.255.145.254
   port: 22222
@@ -2861,20 +2907,19 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 039
+- name: 美国 042
   type: vmess
   network: ws
-  server: 173.245.49.190
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: c9f0fa11-e4d4-1c50-2fd2-1c41f7b2ff89.cnnic.rip
+  port: 80
+  uuid: d761c5e4-8af1-4be8-8b20-af82fff30af2
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: tms.dingtalk.com
+    path: /
 - name: IE 4 → tg@nicevpn123
   server: 54.72.176.224
   port: 22222
@@ -2900,20 +2945,20 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 040
+- name: 美国 043
   type: vmess
   network: ws
-  server: 173.245.49.113
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: powerservice.com
+  port: 443
+  uuid: 0764a598-82c4-4b41-ba10-551a625beed5
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: uk2.v2rayserv.com
+    path: /sshocean
 - name: IE 5 → tg@nicevpn123
   server: 52.169.202.174
   port: 28612
@@ -2938,10 +2983,10 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: 美国 041
+- name: 美国 044
   type: vmess
   network: ws
-  server: 173.245.49.111
+  server: 103.21.244.91
   port: 8443
   uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
@@ -2979,10 +3024,10 @@ proxies:
     headers:
       Host: uae.unixzone.us
     path: /
-- name: 美国 042
+- name: 美国 045
   type: vmess
   network: ws
-  server: 172.67.200.107
+  server: 103.21.244.230
   port: 8443
   uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
@@ -3014,10 +3059,10 @@ proxies:
   tls: false
   type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-- name: 美国 043
+- name: 美国 046
   type: vmess
   network: ws
-  server: 172.67.141.197
+  server: 103.21.244.17
   port: 8443
   uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
@@ -3054,19 +3099,15 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: 美国 044
+- name: 伊朗 003
   type: vmess
-  network: ws
-  server: 162.159.135.42
-  port: 80
-  uuid: 8b6dd709-4d4e-4b92-f542-54a676efbfe4
+  network: http
+  server: ir.sanich.loc.cc
+  port: 25833
+  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
   skip-cert-verify: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: la.awsbest.com
-    path: /shares
 - name: IE 9 → tg@nicevpn123
   server: 34.254.88.91
   port: 22222
@@ -3094,20 +3135,15 @@ proxies:
     headers:
       Host: s2.subs.ccwu.cc
     path: /?ed=2048fp=chrome
-- name: 美国 045
+- name: 美国 047
   type: vmess
-  network: ws
-  server: 141.193.213.10
-  port: 443
-  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+  network: http
+  server: ttse.sublinkplas.ir
+  port: 37703
+  uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: fr1.trump2023.org
-    path: /9JZFDTKE
 - name: IL 1 → tg@nicevpn123
   server: 193.182.144.65
   port: 989
@@ -3137,20 +3173,20 @@ proxies:
     headers:
       Host: lunex.zonexbest.xyz
     path: /Lunex
-- name: 美国 046
+- name: 美国 048
   type: vmess
   network: ws
-  server: 103.21.244.169
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 141.193.213.20
+  port: 443
+  uuid: 6d11cad4-be87-4b05-aa1d-0d19b011a6d3
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: SG-244-255.shoptunnel.live
-    path: /8cda48b3
+      Host: hope.jingledev.me
+    path: /zvtyvws
 - name: IL 2 → tg@nicevpn123
   server: 192.71.27.87
   port: 989
@@ -3178,19 +3214,19 @@ proxies:
     headers:
       Host: permskiykray.click
     path: /
-- name: 美国 047
+- name: 巴西 006
   type: vmess
   network: ws
-  server: 104.19.19.243
-  port: 8880
-  uuid: e3dba91f-b31c-473a-8f17-92e1dedda38f
+  server: 186.240.149.219
+  port: 80
+  uuid: 8870c04f-fb75-456f-ae9d-b8a189ccd3ef
   skip-cert-verify: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: c8w6stpcephkomzy.gongyiyun.cf
-    path: /
+      Host: smarty.co.uk.elsherif123.online
+    path: /vmess
 - name: IL 3 → tg@nicevpn123
   server: 193.182.144.240
   port: 989
@@ -3216,20 +3252,20 @@ proxies:
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: 美国 048
+- name: 美国 049
   type: vmess
   network: ws
-  server: v2ray.ibgfw.top
-  port: 2083
-  uuid: 554f7aa8-632d-463d-b496-05433328edbe
+  server: 161.35.229.94
+  port: 443
+  uuid: 27848739-7e62-4138-9fd3-098a63964b6b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: v2ray.ibgfw.top
-    path: /PK9sTRVt/
+      Host: 161.35.229.94
+    path: /
 - name: IM 1 → tg@nicevpn123
   server: 37.235.55.42
   port: 989
@@ -3255,20 +3291,19 @@ proxies:
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: 泰国 001
+- name: 美国 050
   type: vmess
   network: ws
-  server: cacerts.digicert.com
-  port: 443
-  uuid: 12e08256-da5d-4b1c-aeca-8c973ccceef8
+  server: shopify.com
+  port: 80
+  uuid: 353bbf5f-a264-4731-e735-984e611c2e01
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: gcssg.sylu.cyou
-    path: /Falling42gcssgnode
+      Host: tgus.cloudflare.quest
+    path: /
 - name: IM 2 → tg@nicevpn123
   server: 192.71.211.161
   port: 989
@@ -3291,20 +3326,20 @@ proxies:
   tls: true
   type: vless
   uuid: 88888888-8888-8888-8888-888888888888
-- name: 美国 049
+- name: 美国 051
   type: vmess
   network: ws
-  server: powerservice.com
+  server: 64.112.42.73
   port: 443
-  uuid: 0764a598-82c4-4b41-ba10-551a625beed5
+  uuid: 4946f776-0af3-49f3-acad-d157475d253e
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: uk2.v2rayserv.com
-    path: /sshocean
+      Host: www.shunxin.ml
+    path: /P0S5U7NK
 - name: IM 3 → tg@nicevpn123
   server: 37.235.55.21
   port: 989
@@ -3334,19 +3369,20 @@ proxies:
     headers:
       Host: hub.victoriamet.net
     path: /gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588
-- name: 美国 050
+- name: 美国 052
   type: vmess
   network: ws
-  server: 172.67.196.0
-  port: 80
-  uuid: 73d843a1-17b3-4a7e-a31f-eada9b175b36
+  server: 104.233.240.59
+  port: 443
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   skip-cert-verify: true
-  alterId: 0
+  tls: true
+  alterId: 64
   cipher: auto
   ws-opts:
     headers:
-      Host: gheychi.betterthanunix.ml
-    path: /ws
+      Host: 104.233.240.59
+    path: /
 - name: IR 1 → tg@nicevpn123
   server: 45.81.18.85
   port: 38483
@@ -3373,20 +3409,20 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- name: 美国 051
+- name: 美国 053
   type: vmess
   network: ws
-  server: 103.21.244.91
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 172.67.143.74
+  port: 443
+  uuid: A9A56660-4554-4278-863A-D3CE30294B59
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: pure.daycat.space
+    path: /
 - name: IR 10 → tg@nicevpn123
   server: 89.39.208.217
   port: 7021
@@ -3417,20 +3453,20 @@ proxies:
     headers:
       Host: rockdash113.argonaft2.online
     path: /api
-- name: 美国 052
+- name: 美国 054
   type: vmess
   network: ws
-  server: 103.21.244.230
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 172.64.144.100
+  port: 443
+  uuid: 6e9217de-ad7e-4a67-bd17-a6dca951733b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: lg3.zhujicn2.com
+    path: /
 - name: IR 11 → tg@nicevpn123
   server: 212.80.9.133
   port: 2002
@@ -3463,20 +3499,20 @@ proxies:
     headers:
       Host: tool.toolfable.com
     path: /70079ed6b1a3
-- name: 美国 053
+- name: 美国 055
   type: vmess
   network: ws
-  server: 141.193.213.20
+  server: 172.64.153.150
   port: 443
-  uuid: 6d11cad4-be87-4b05-aa1d-0d19b011a6d3
+  uuid: bf4619e4-01dc-48ca-be08-0976b54968ce
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: hope.jingledev.me
-    path: /zvtyvws
+      Host: lg5.zhujicn2.com
+    path: /dongtaiwang.com
 - name: IR 2 → tg@nicevpn123
   server: 217.219.212.8
   port: 420
@@ -3502,20 +3538,20 @@ proxies:
   tls: true
   type: vless
   uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-- name: 美国 054
+- name: 美国 056
   type: vmess
   network: ws
-  server: 103.21.244.70
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: sgp.kapok.buzz
+  port: 443
+  uuid: c1bac6b8-934a-44e2-9cf2-ee0db1fc1c85
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: sgp.kapok.buzz
+    path: /4befdd8a6/
 - name: IR 3 → tg@nicevpn123
   server: 188.121.117.32
   port: 443
@@ -3537,20 +3573,20 @@ proxies:
   tls: false
   type: vless
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-- name: 美国 055
+- name: 美国 057
   type: vmess
   network: ws
-  server: 103.21.244.219
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 141.101.115.2
+  port: 443
+  uuid: a5ba8b2b-8fc5-4521-a35e-9281be61c1c3
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: lg1.zhujicn2.com
+    path: /dongtaiwang.com
 - name: IR 4 → tg@nicevpn123
   server: 195.238.126.84
   port: 9039
@@ -3571,20 +3607,20 @@ proxies:
   tls: false
   type: vless
   uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-- name: 美国 056
+- name: 美国 058
   type: vmess
   network: ws
-  server: 103.21.244.17
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 172.64.155.200
+  port: 443
+  uuid: a8030afd-812a-4afe-a766-9c76ff3eddd4
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: lg4.zhujicn2.com
+    path: /
 - name: IR 6 → tg@nicevpn123
   server: 178.239.150.170
   port: 80
@@ -3613,20 +3649,20 @@ proxies:
   uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
   ws-opts:
     path: /vless-ws
-- name: 美国 057
+- name: 美国 059
   type: vmess
   network: ws
-  server: 173.245.49.238
-  port: 8443
-  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
+  server: 198.41.212.30
+  port: 443
+  uuid: 105c635f-918d-4b2a-8c9d-d5426e94eb4b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us-171-78.shoptunnel.live
-    path: /8cda48b3
+      Host: lg2.zhujicn2.com
+    path: /dongtaiwang.com
 - name: IR 7 → tg@nicevpn123
   server: 31.14.123.194
   port: 53300
@@ -3655,19 +3691,20 @@ proxies:
   uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
   ws-opts:
     path: /vless/
-- name: 美国 058
+- name: 美国 060
   type: vmess
   network: ws
-  server: guolicheng.cfd
-  port: 2052
-  uuid: c22b6896-0009-42bf-c787-cc4695261bb9
+  server: 172.67.218.162
+  port: 443
+  uuid: 70d9bf20-3e6b-4cd3-ff28-b62567ff5a23
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: us.hoox.cf
-    path: /video?ed=2048
+      Host: eu.ptuu.tk
+    path: /
 - name: IR 9 → tg@nicevpn123
   server: 31.47.45.146
   port: 26000
@@ -3696,20 +3733,20 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 美国 059
+- name: 美国 061
   type: vmess
   network: ws
-  server: 162.159.135.42
+  server: 172.67.196.0
   port: 443
-  uuid: 12e08256-da5d-4b1c-aeca-8c973ccceef8
+  uuid: 4db99e96-3ee3-419c-b1fb-856975801380
   skip-cert-verify: true
   tls: true
-  alterId: 0
+  alterId: 64
   cipher: auto
   ws-opts:
     headers:
-      Host: gcoresg.sylu.cyou
-    path: /Falling42gcoresgnode
+      Host: localhoster.ml
+    path: /ray
 - name: IT 1 → tg@nicevpn123
   server: 188.114.98.20
   port: 8443
@@ -3740,20 +3777,20 @@ proxies:
   tls: true
   type: vless
   uuid: ced310d4-b55a-484a-a048-7d5151347c55
-- name: 美国 060
+- name: 美国 062
   type: vmess
   network: ws
-  server: 162.159.128.7
-  port: 443
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  server: 172.67.190.145
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: opfr1.v2rayfree1.xyz
-    path: /IYKLD53M
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: IT 10 → tg@nicevpn123
   server: 212.102.47.198
   port: 443
@@ -3783,20 +3820,19 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /
-- name: 美国 061
+- name: 英国 002
   type: vmess
   network: ws
-  server: 198.41.203.6
-  port: 443
-  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+  server: frankfurt.faforex.eu.org
+  port: 23451
+  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: fr1.trump2023.org
-    path: /9JZFDTKE
+      Host: us-new03.daluquan.top
+    path: /itdog?ed=2560
 - name: IT 11 → tg@nicevpn123
   server: 188.114.99.0
   port: 8443
@@ -3828,20 +3864,19 @@ proxies:
     headers:
       Host: 138.2.102.168
     path: /
-- name: 美国 062
+- name: 美国 063
   type: vmess
   network: ws
-  server: 190.93.244.2
-  port: 443
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  server: shhh001.oraclenat.cc
+  port: 23451
+  uuid: b72474af-2e83-4a8e-a4da-bb370dc97074
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg1.trump2023.us
-    path: /ECTCJ0DF
+      Host: shhh001.oraclenat.cc
+    path: /
 - name: IT 12 → tg@nicevpn123
   server: 188.114.96.15
   port: 443
@@ -3875,20 +3910,19 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnws
-- name: 美国 063
+- name: 美国 064
   type: vmess
   network: ws
-  server: JP032009.ssgreen.org
+  server: visa.com
   port: 443
-  uuid: f12e8414-948e-4ef4-93b6-96ea49883461
+  uuid: 402d0617-2cc5-4f15-98b3-285e399abb70
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: JP032009.ssgreen.org
-    path: /wes
+      Host: go.daluquan.top
+    path: /
 - name: IT 14 → tg@nicevpn123
   server: 188.114.98.0
   port: 443
@@ -3910,20 +3944,19 @@ proxies:
   tls: false
   type: vless
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-- name: 美国 064
+- name: 美国 065
   type: vmess
   network: ws
-  server: ghus06.westmgreen.com
-  port: 443
-  uuid: 40a86ab1-d033-40b1-b28b-129a573eb56d
+  server: jp2.1vpn.sbs
+  port: 80
+  uuid: df4a2a93-6717-4f90-9856-36d7a44639cc
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: ghus06.westmgreen.com
-    path: /wes
+      Host: jp2.1vpn.sbs
+    path: /kiulujunuqs
 - name: IT 15 → tg@nicevpn123
   server: 176.105.252.178
   port: 998
@@ -3951,20 +3984,20 @@ proxies:
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
     path: /put
-- name: 美国 065
+- name: 美国 074
   type: vmess
   network: ws
-  server: ghus02.westmgreen.com
-  port: 443
-  uuid: 36a46755-2336-464f-8d9a-463cb6470f01
+  server: 103.21.244.70
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: ghus02.westmgreen.com
-    path: /wes
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: IT 16 → tg@nicevpn123
   server: 188.114.97.3
   port: 443
@@ -4007,20 +4040,19 @@ proxies:
     headers:
       Host: shazam.wbciran.com
     path: /u7HtaBd
-- name: 美国 066
+- name: 美国 075
   type: vmess
   network: ws
-  server: rn.orangebeta.pp.ua
-  port: 53961
-  uuid: 754088fe-d634-4049-94c4-5aa3b466bcb4
+  server: 104.19.19.243
+  port: 8880
+  uuid: e3dba91f-b31c-473a-8f17-92e1dedda38f
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: rn.orangebeta.pp.ua
-    path: 754088fe-d634-4049-94c4-5aa3b466bcb4-vm
+      Host: c8w6stpcephkomzy.gongyiyun.cf
+    path: /
 - name: IT 17 → tg@nicevpn123
   server: 188.114.96.65
   port: 8443
@@ -4059,20 +4091,20 @@ proxies:
     headers:
       Host: 129.146.20.52
     path: /
-- name: 美国 067
+- name: 美国 076
   type: vmess
   network: ws
-  server: ghus19.westmgreen.com
-  port: 443
-  uuid: b1cc48c9-1b06-4e72-ae89-d07e0c451009
+  server: v2ray.ibgfw.top
+  port: 2083
+  uuid: 554f7aa8-632d-463d-b496-05433328edbe
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: ghus19.westmgreen.com
-    path: /wes
+      Host: v2ray.ibgfw.top
+    path: /PK9sTRVt/
 - name: IT 19 → tg@nicevpn123
   server: 188.114.97.2
   port: 443
@@ -4106,20 +4138,19 @@ proxies:
   tls: false
   type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-- name: 美国 068
+- name: 美国 077
   type: vmess
   network: ws
-  server: 161.35.229.94
-  port: 443
-  uuid: 27848739-7e62-4138-9fd3-098a63964b6b
+  server: 172.67.196.0
+  port: 80
+  uuid: 73d843a1-17b3-4a7e-a31f-eada9b175b36
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 161.35.229.94
-    path: /
+      Host: gheychi.betterthanunix.ml
+    path: /ws
 - name: IT 2 → tg@nicevpn123
   server: 188.114.97.53
   port: 443
@@ -4153,19 +4184,20 @@ proxies:
   port: 43558
   server: 130.49.189.158
   type: ss
-- name: 美国 069
+- name: 美国 078
   type: vmess
   network: ws
-  server: shopify.com
-  port: 80
-  uuid: 353bbf5f-a264-4731-e735-984e611c2e01
+  server: 103.21.244.219
+  port: 8443
+  uuid: a6a37e04-5e81-44c9-be53-baa3ff46eb8b
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: tgus.cloudflare.quest
-    path: /
+      Host: us-171-78.shoptunnel.live
+    path: /8cda48b3
 - name: IT 20 → tg@nicevpn123
   server: 185.230.245.213
   port: 2377
@@ -4193,20 +4225,19 @@ proxies:
   port: 8388
   server: 152.53.1.57
   type: ss
-- name: 美国 070
+- name: 美国 079
   type: vmess
   network: ws
-  server: 64.112.42.73
-  port: 443
-  uuid: 4946f776-0af3-49f3-acad-d157475d253e
+  server: guolicheng.cfd
+  port: 2052
+  uuid: c22b6896-0009-42bf-c787-cc4695261bb9
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: www.shunxin.ml
-    path: /P0S5U7NK
+      Host: us.hoox.cf
+    path: /video?ed=2048
 - name: IT 22 → tg@nicevpn123
   server: 188.114.98.224
   port: 8443
@@ -4240,20 +4271,20 @@ proxies:
   port: 19999
   server: 188.191.111.29
   type: ss
-- name: 美国 071
+- name: 美国 080
   type: vmess
   network: ws
-  server: 104.233.240.59
+  server: JP032009.ssgreen.org
   port: 443
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  uuid: f12e8414-948e-4ef4-93b6-96ea49883461
   skip-cert-verify: true
   tls: true
-  alterId: 64
+  alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 104.233.240.59
-    path: /
+      Host: JP032009.ssgreen.org
+    path: /wes
 - name: IT 23 → tg@nicevpn123
   server: 188.114.97.7
   port: 443
@@ -4287,20 +4318,20 @@ proxies:
   port: 19999
   server: 178.93.212.18
   type: ss
-- name: 美国 072
+- name: 美国 081
   type: vmess
   network: ws
-  server: 172.67.143.74
+  server: ghus06.westmgreen.com
   port: 443
-  uuid: A9A56660-4554-4278-863A-D3CE30294B59
+  uuid: 40a86ab1-d033-40b1-b28b-129a573eb56d
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: pure.daycat.space
-    path: /
+      Host: ghus06.westmgreen.com
+    path: /wes
 - name: IT 25 → tg@nicevpn123
   server: 188.114.96.2
   port: 2087
@@ -4335,20 +4366,20 @@ proxies:
   port: 19999
   server: 178.93.212.36
   type: ss
-- name: 美国 073
+- name: 美国 082
   type: vmess
   network: ws
-  server: 172.64.144.100
+  server: ghus02.westmgreen.com
   port: 443
-  uuid: 6e9217de-ad7e-4a67-bd17-a6dca951733b
+  uuid: 36a46755-2336-464f-8d9a-463cb6470f01
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg3.zhujicn2.com
-    path: /
+      Host: ghus02.westmgreen.com
+    path: /wes
 - name: IT 28 → tg@nicevpn123
   server: 855.outline-vpn.cloud
   port: 443
@@ -4380,20 +4411,20 @@ proxies:
   port: 19999
   server: 178.93.212.27
   type: ss
-- name: 美国 074
+- name: 美国 083
   type: vmess
   network: ws
-  server: 172.64.153.150
-  port: 443
-  uuid: bf4619e4-01dc-48ca-be08-0976b54968ce
+  server: rn.orangebeta.pp.ua
+  port: 53961
+  uuid: 754088fe-d634-4049-94c4-5aa3b466bcb4
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg5.zhujicn2.com
-    path: /dongtaiwang.com
+      Host: rn.orangebeta.pp.ua
+    path: 754088fe-d634-4049-94c4-5aa3b466bcb4-vm
 - name: IT 31 → tg@nicevpn123
   server: 188.114.96.6
   port: 443
@@ -4428,20 +4459,20 @@ proxies:
   port: 19999
   server: 178.93.212.198
   type: ss
-- name: 美国 075
+- name: 美国 084
   type: vmess
   network: ws
-  server: sgp.kapok.buzz
+  server: ghus19.westmgreen.com
   port: 443
-  uuid: c1bac6b8-934a-44e2-9cf2-ee0db1fc1c85
+  uuid: b1cc48c9-1b06-4e72-ae89-d07e0c451009
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: sgp.kapok.buzz
-    path: /4befdd8a6/
+      Host: ghus19.westmgreen.com
+    path: /wes
 - name: IT 5 → tg@nicevpn123
   server: 188.114.98.0
   port: 2086
@@ -4471,20 +4502,19 @@ proxies:
   port: 19999
   server: 178.93.212.117
   type: ss
-- name: 美国 076
+- name: 美国 085
   type: vmess
   network: ws
-  server: 141.101.115.2
-  port: 443
-  uuid: a5ba8b2b-8fc5-4521-a35e-9281be61c1c3
+  server: 104.18.95.231
+  port: 80
+  uuid: 812eb086-8442-4799-9d92-112fd1a225af
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg1.zhujicn2.com
-    path: /dongtaiwang.com
+      Host: 967183633138002025041119231526459.s15.chibaba.filegear-sg.me
+    path: /s15.html
 - name: IT 6 → tg@nicevpn123
   server: 188.114.96.3
   port: 2083
@@ -4513,20 +4543,19 @@ proxies:
   port: 19999
   server: 178.93.212.153
   type: ss
-- name: 美国 077
+- name: 美国 086
   type: vmess
   network: ws
-  server: 172.64.155.200
-  port: 443
-  uuid: a8030afd-812a-4afe-a766-9c76ff3eddd4
+  server: 172.67.75.172
+  port: 80
+  uuid: 0c5e59d4-2ab3-4dc7-8b56-4ee355551162
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg4.zhujicn2.com
-    path: /
+      Host: 173578851232252025041119231677671.s15.chibaba.filegear-sg.me
+    path: /s15.html
 - name: IT 9 → tg@nicevpn123
   server: 188.114.97.3
   port: 443
@@ -4555,20 +4584,19 @@ proxies:
   port: 19999
   server: 178.93.212.72
   type: ss
-- name: 美国 078
+- name: 美国 087
   type: vmess
   network: ws
-  server: 198.41.212.30
-  port: 443
-  uuid: 105c635f-918d-4b2a-8c9d-d5426e94eb4b
+  server: 172.67.70.92
+  port: 80
+  uuid: 0ad4e581-231b-4676-ad75-d8d2db103795
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: lg2.zhujicn2.com
-    path: /dongtaiwang.com
+      Host: 806379247235432025041118283937229.s15.chibaba.filegear-sg.me
+    path: /s15.html
 - name: KE 1 → tg@nicevpn123
   server: 62.12.116.66
   port: 989
@@ -4596,20 +4624,19 @@ proxies:
   port: 8118
   server: 51.79.85.185
   type: ss
-- name: 美国 079
+- name: 美国 088
   type: vmess
   network: ws
-  server: 172.67.218.162
-  port: 443
-  uuid: 70d9bf20-3e6b-4cd3-ff28-b62567ff5a23
+  server: 104.21.23.72
+  port: 80
+  uuid: 812eb086-8442-4799-9d92-112fd1a225af
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: eu.ptuu.tk
-    path: /
+      Host: 606299202799642025041119231566110.s15.chibaba.filegear-sg.me
+    path: /s15.html
 - name: KZ 1 → tg@nicevpn123
   server: kz.telegavpn.com
   port: 35152
@@ -4637,20 +4664,20 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- name: 美国 080
+- name: 巴西 007
   type: vmess
   network: ws
-  server: 172.67.196.0
+  server: 188.114.99.205
   port: 443
-  uuid: 4db99e96-3ee3-419c-b1fb-856975801380
+  uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
   skip-cert-verify: true
   tls: true
-  alterId: 64
+  alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: localhoster.ml
-    path: /ray
+      Host: linde06.indiavideo.sbs
+    path: /linkws
 - name: KZ 2 → tg@nicevpn123
   server: kz.telegavpn.com
   port: 35152
@@ -4678,19 +4705,20 @@ proxies:
   port: 19999
   server: 82.153.233.63
   type: ss
-- name: 美国 081
+- name: 美国 089
   type: vmess
   network: ws
-  server: 104.18.95.231
-  port: 80
-  uuid: 812eb086-8442-4799-9d92-112fd1a225af
+  server: 104.21.15.36
+  port: 443
+  uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 967183633138002025041119231526459.s15.chibaba.filegear-sg.me
-    path: /s15.html
+      Host: linde06.indiavideo.sbs
+    path: /linkws
 - name: KZ 3 → tg@nicevpn123
   server: 188.94.155.82
   port: 35152
@@ -4718,19 +4746,20 @@ proxies:
   port: 19999
   server: 178.94.213.18
   type: ss
-- name: 美国 082
+- name: 美国 090
   type: vmess
   network: ws
-  server: 172.67.75.172
-  port: 80
-  uuid: 0c5e59d4-2ab3-4dc7-8b56-4ee355551162
+  server: 141.101.121.34
+  port: 8443
+  uuid: 3bb3c730-e107-49c5-a0b2-b576d1b26a5e
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 173578851232252025041119231677671.s15.chibaba.filegear-sg.me
-    path: /s15.html
+      Host: 1743919978.speed.laxha.cccp.freefly.pp.ua
+    path: /
 - name: LT 1 → tg@nicevpn123
   server: 91.149.236.44
   port: 26639
@@ -4764,19 +4793,20 @@ proxies:
   port: 19999
   server: 82.153.233.81
   type: ss
-- name: 美国 083
+- name: 印度 001
   type: vmess
   network: ws
-  server: 172.67.70.92
-  port: 80
-  uuid: 0ad4e581-231b-4676-ad75-d8d2db103795
+  server: 202.78.162.5
+  port: 443
+  uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea
   skip-cert-verify: true
+  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 806379247235432025041118283937229.s15.chibaba.filegear-sg.me
-    path: /s15.html
+      Host: irsoft.sytes.net
+    path: /
 - name: LT 2 → tg@nicevpn123
   server: 46.183.184.61
   port: 989
@@ -4804,19 +4834,19 @@ proxies:
   port: 19999
   server: 152.233.16.130
   type: ss
-- name: 美国 084
+- name: 美国 091
   type: vmess
   network: ws
-  server: 104.21.23.72
-  port: 80
-  uuid: 812eb086-8442-4799-9d92-112fd1a225af
+  server: 104.21.82.183
+  port: 8880
+  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
   skip-cert-verify: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 606299202799642025041119231566110.s15.chibaba.filegear-sg.me
-    path: /s15.html
+      Host: server26.beheshtbaneh.com
+    path: /
 - name: LT 3 → tg@nicevpn123
   server: 46.183.184.60
   port: 989
@@ -4844,20 +4874,19 @@ proxies:
   port: 55315
   server: dc.goharirad.sbs
   type: ss
-- name: 巴西 006
+- name: 捷克 002
   type: vmess
   network: ws
-  server: 188.114.99.205
-  port: 443
-  uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+  server: 109.123.230.157
+  port: 80
+  uuid: 59517e0b-ae1c-41d3-9c44-c44cea6f7546
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: linde06.indiavideo.sbs
-    path: /linkws
+      Host: internet.life.com.by
+    path: /takeshi.wiki
 - name: LT 4 → tg@nicevpn123
   server: 46.183.184.62
   port: 989
@@ -4885,20 +4914,19 @@ proxies:
   port: 19999
   server: 152.233.20.235
   type: ss
-- name: 美国 085
+- name: 乌克兰 001
   type: vmess
   network: ws
-  server: 104.21.15.36
-  port: 443
-  uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+  server: 94.131.14.177
+  port: 2082
+  uuid: 2c5fee13-f08b-4ba8-86db-27dd51cb9781
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: linde06.indiavideo.sbs
-    path: /linkws
+      Host: 94.131.14.177
+    path: /vmess
 - name: LU 1 → tg@nicevpn123
   server: 92.38.163.53
   port: 989
@@ -4926,19 +4954,18 @@ proxies:
   port: 19999
   server: 95.177.109.35
   type: ss
-- name: 美国 086
+- name: 菲律宾 001
   type: vmess
   network: ws
-  server: 141.101.121.34
-  port: 8443
-  uuid: 3bb3c730-e107-49c5-a0b2-b576d1b26a5e
+  server: 120.28.10.46
+  port: 80
+  uuid: ecba5b33-f768-4d8a-b004-b29e8e5c676f
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: 1743919978.speed.laxha.cccp.freefly.pp.ua
+      Host: sazgar.serveirc.com
     path: /
 - name: LU 2 → tg@nicevpn123
   server: 5.8.41.89
@@ -4967,19 +4994,18 @@ proxies:
   port: 19999
   server: 82.153.62.54
   type: ss
-- name: 印度 001
+- name: 乌兹别克斯坦 001
   type: vmess
   network: ws
-  server: 202.78.162.5
-  port: 443
-  uuid: 2ff97c6d-8557-42a4-b43f-19c77c5959ea
+  server: 37.110.209.228
+  port: 80
+  uuid: ecba5b33-f768-4d8a-b004-b29e8e5c676f
   skip-cert-verify: true
-  tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: irsoft.sytes.net
+      Host: sazgar.serveirc.com
     path: /
 - name: LV 1 → tg@nicevpn123
   server: 46.183.217.232
@@ -5008,86 +5034,6 @@ proxies:
   port: 19999
   server: 158.173.197.18
   type: ss
-- name: 美国 087
-  type: vmess
-  network: ws
-  server: 104.21.82.183
-  port: 8880
-  uuid: 5a7021e0-26b4-45d6-b175-fe551601ca97
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: server26.beheshtbaneh.com
-    path: /
-- name: LV 2 → tg@nicevpn123
-  server: ua-full.privateip.net
-  port: 443
-  type: trojan
-  password: 1a57ce8f-a4dd-474a-b00f-2f907290db90
-  skip-cert-verify: true
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2207352499
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 217.119.143.18
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.72
-  type: ss
-- name: 捷克 002
-  type: vmess
-  network: ws
-  server: 109.123.230.157
-  port: 80
-  uuid: 59517e0b-ae1c-41d3-9c44-c44cea6f7546
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: internet.life.com.by
-    path: /takeshi.wiki
-- name: LV 3 → tg@nicevpn123
-  server: 195.123.213.46
-  port: 443
-  type: trojan
-  password: 1a57ce8f-a4dd-474a-b00f-2f907290db90
-  skip-cert-verify: true
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2212872176
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
-  server: 163.128.98.245
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 93.177.115.99
-  type: ss
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -5099,7 +5045,7 @@ proxy-groups:
   - 🇺🇸 United States [GH:SoliSpirit/v2ray-configs]
   - SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   - 防范境外势力渗透
-  - 巴西 001
+  - 巴西 003
   - 🇩🇪_DE_德国_IPV4
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   - AF 1 → tg@nicevpn123
@@ -5108,194 +5054,202 @@ proxy-groups:
   - VMESS-未知>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-547.rtxconfigz.shop:8080
   - '防范境外势力渗透 #1'
   - 澳大利亚 001
-  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   - AL 1 → tg@nicevpn123
   - nl|f92b|puddincat07@Telegram
   - 🇺🇸 United States/Chicago [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国>日本-NF解锁日本地区非自制剧-ChatGPT-YouTube-t1.620720.xyz:8443
   - '防范境外势力渗透 #2'
   - 澳大利亚 002
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - AL 2 → tg@nicevpn123
   - nl|2d27|puddincat07@Telegram
   - 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode]
   - SS-阿塞拜疆-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-45.154.204.7:990
   - '防范境外势力渗透 #3'
   - 澳大利亚 003
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
   - AO 1 → tg@nicevpn123
   - nl|8e6f|puddincat07@Telegram
   - 🇫🇷 France/Paris [TG]
   - SS-英国-NF解锁自制剧-ChatGPT-TikTok-146.19.49.251:443
   - '防范境外势力渗透 #4'
   - 澳大利亚 004
+  - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - AO 2 → tg@nicevpn123
   - nl|bc46|puddincat07@Telegram
   - '🇫🇷 France/Paris [TG] #2'
   - VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-15.235.41.200:80
   - '防范境外势力渗透 #5'
-  - 美国 006
+  - 美国 010
   - 🇺🇸_US_美国_IPV4
+  - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - AR 1 → tg@nicevpn123
   - nl|6a01|puddincat07@Telegram
   - 🇩🇪 Germany/Frankfurt am Main [TG]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-71.19.148.143:443
   - '防范境外势力渗透 #6'
-  - 英国 001
+  - 美国 011
   - 🇺🇸_US_美国_IPV4 (2)
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - AR 2 → tg@nicevpn123
   - nl|1cc0|puddincat07@Telegram
   - 🇨🇦 Canada/Montreal [TG]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-38.92.10.226:45979
   - '防范境外势力渗透 #7'
-  - 巴西 003
+  - 美国 012
   - 🇹🇼_TW_台湾_IPV4
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - AR 3 → tg@nicevpn123
   - nl|468f|puddincat07@Telegram
   - 🇺🇸 United States/Newark [TG]
   - SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990
   - '防范境外势力渗透 #8'
-  - 俄罗斯 001
+  - 比利时 001
   - 🇭🇰_HK_香港_IPV4
+  - ❓Other_1|3.4MB/s
   - AR 4 → tg@nicevpn123
   - nl|5013|puddincat07@Telegram
   - shadowsocks-2175252826
   - 🇺🇸 United States/San Francisco [GH:ripaojiedian/freenode]
   - VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80
   - '防范境外势力渗透 #9'
-  - 美国 011
+  - 美国 013
   - 🇹🇼_TW_台湾_IPV4 (2)
+  - 🇯🇵JP_3|3.8MB/s
   - AR 5 → tg@nicevpn123
   - xx|14f5|puddincat07@Telegram
   - shadowsocks-2205943007
   - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
   - 'https://a*******9.com #2'
-  - 德国 002
+  - 美国 014
   - 🇭🇰_HK_香港_IPV4 (2)
+  - 🇯🇵JP_4|4.8MB/s
   - AT 1 → tg@nicevpn123
   - nl|3eaa|puddincat07@Telegram
   - shadowsocks-2189698477
   - 🇺🇸 United States/Staten Island [TG]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
-  - 俄罗斯 002
+  - 巴西 004
   - 🇺🇸_US_美国_IPV4 (3)
   - AT 2 → tg@nicevpn123
   - xx|0291|puddincat07@Telegram
   - shadowsocks-1870576350
   - 🇳🇱 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-15.204.247.49:12000
-  - 瑞典 001
+  - 美国 015
   - 🇺🇸_US_美国_IPV4 (4)
   - AT 3 → tg@nicevpn123
   - sg|9317|puddincat07@Telegram
   - shadowsocks-2228901803
   - 🇺🇸 United States/Phoenix [GH:MatinGhanbari/v2ray-conf]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-pupas-shirting-unsung.freesocks.work:443
-  - 美国 012
+  - 法国 002
   - 🇺🇸_US_美国_IPV4 (5)
   - AT 4 → tg@nicevpn123
   - us|2abc|puddincat07@Telegram
   - shadowsocks-2212107387
   - SS-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:990
-  - 伊朗 002
+  - 日本 002
   - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   - BA 1 → tg@nicevpn123
   - it|cc8d|puddincat07@Telegram
   - shadowsocks-2212138531
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-v2ray.codefyinc.com:443
-  - 美国 013
+  - 美国 016
   - 🇫🇷_FR_法国_IPV4
   - BE 1 → tg@nicevpn123
   - shadowsocks-2169787318
   - 🇮🇪 Ireland/Dublin [TG]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443
-  - 英国 002
+  - 捷克 001
   - 🇺🇸_US_美国_IPV4 (6)
   - BE 2 → tg@nicevpn123
   - shadowsocks-2178648830
   - 🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-198.23.174.168:20086
-  - 荷兰 003
+  - 美国 017
   - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   - BE 3 → tg@nicevpn123
   - shadowsocks-2222709965
   - '🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2'
   - SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989
-  - 美国 014
+  - 日本 003
   - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - BE 4 → tg@nicevpn123
   - shadowsocks-2233462707
   - 🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443
-  - 中国 001
+  - 英国 001
   - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   - BE 5 → tg@nicevpn123
   - shadowsocks-2174909790
   - '🇮🇪 Ireland/Dublin [TG] #2'
   - VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080
-  - 美国 015
+  - 美国 018
   - BG 1 → tg@nicevpn123
   - shadowsocks-2205942980
   - 🇩🇪 Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443
-  - 中国 002
+  - 美国 019
   - BG 10 → tg@nicevpn123
   - shadowsocks-2212138538
   - '🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #2'
   - VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443
-  - 美国 016
+  - 美国 020
   - BG 11 → tg@nicevpn123
   - shadowsocks-2233462695
   - VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083
-  - 英国 003
+  - 伯利兹 001
   - BG 12 → tg@nicevpn123
   - shadowsocks-2212404475
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.175.87.207:10011
-  - 美国 017
+  - 伯利兹 002
   - BG 13 → tg@nicevpn123
   - shadowsocks-2186688341
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443
-  - 美国 018
+  - 伯利兹 003
   - BG 14 → tg@nicevpn123
   - shadowsocks-2208015659
   - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443
-  - 其他 011
+  - 美国 021
   - BG 15 → tg@nicevpn123
   - shadowsocks-2233461746
   - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443
-  - 其他 012
+  - 美国 022
   - BG 16 → tg@nicevpn123
   - shadowsocks-2178648872
-  - 美国 019
+  - 美国 023
   - BG 17 → tg@nicevpn123
   - shadowsocks-2213886443
-  - 其他 013
+  - 美国 024
   - BG 18 → tg@nicevpn123
   - shadowsocks-2175252706
-  - 其他 016
+  - 美国 025
   - BG 19 → tg@nicevpn123
   - shadowsocks-2179486749
-  - 美国 028
+  - 美国 026
   - BG 3 → tg@nicevpn123
   - shadowsocks-2231302540
-  - 美国 029
+  - 美国 027
   - BG 5 → tg@nicevpn123
   - shadowsocks-2208015655
-  - 捷克 001
+  - 美国 028
   - BG 7 → tg@nicevpn123
   - shadowsocks-2208015672
-  - 美国 030
+  - 美国 029
   - BR 1 → tg@nicevpn123
   - shadowsocks-2179486773
-  - 日本 001
+  - 美国 030
   - CH 1 → tg@nicevpn123
   - shadowsocks-2205943000
-  - 英国 004
+  - 美国 031
   - CH 2 → tg@nicevpn123
   - shadowsocks-2222758031
-  - 美国 031
+  - 美国 032
   - CH 3 → tg@nicevpn123
   - shadowsocks-2208015664
-  - 美国 032
+  - 巴西 005
   - CH 4 → tg@nicevpn123
   - shadowsocks-2219168275
   - 美国 033
@@ -5304,240 +5258,232 @@ proxy-groups:
   - 美国 034
   - CY 1 → tg@nicevpn123
   - shadowsocks-2178649314
-  - 伯利兹 001
+  - 美国 035
   - EC 1 → tg@nicevpn123
   - shadowsocks-1957196928
-  - 伯利兹 002
+  - 美国 036
   - FI 1 → tg@nicevpn123
   - shadowsocks-2213886448
-  - 伯利兹 003
+  - 美国 037
   - FI 2 → tg@nicevpn123
   - shadowsocks-2175252805
-  - 美国 035
+  - 美国 038
   - IE 1 → tg@nicevpn123
   - shadowsocks-2225703469
-  - 美国 036
+  - 美国 039
   - IE 10 → tg@nicevpn123
   - shadowsocks-2179487662
-  - 巴西 005
+  - 美国 040
   - IE 11 → tg@nicevpn123
   - shadowsocks-2208015666
-  - 美国 037
+  - 美国 041
   - IE 2 → tg@nicevpn123
   - shadowsocks-2206727266
-  - 美国 038
+  - 泰国 001
   - IE 3 → tg@nicevpn123
   - shadowsocks-2178648941
-  - 美国 039
+  - 美国 042
   - IE 4 → tg@nicevpn123
   - shadowsocks-2207506580
-  - 美国 040
+  - 美国 043
   - IE 5 → tg@nicevpn123
   - shadowsocks-2179486683
-  - 美国 041
+  - 美国 044
   - IE 6 → tg@nicevpn123
   - shadowsocks-2179486755
   - 🏳[www.v2nodes.com] vless-
-  - 美国 042
+  - 美国 045
   - IE 7 → tg@nicevpn123
   - shadowsocks-2174909849
   - 🇳🇱[www.v2nodes.com] vless-NL
-  - 美国 043
+  - 美国 046
   - IE 8 → tg@nicevpn123
   - shadowsocks-2178648950
   - 🇸🇬[www.v2nodes.com] vless-SG-3...
-  - 美国 044
+  - 伊朗 003
   - IE 9 → tg@nicevpn123
   - shadowsocks-2197518736
   - '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - 美国 045
+  - 美国 047
   - IL 1 → tg@nicevpn123
   - shadowsocks-2208264285
   - '🏳[www.v2nodes.com] vless- #1'
-  - 美国 046
+  - 美国 048
   - IL 2 → tg@nicevpn123
   - shadowsocks-2174909799
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 美国 047
+  - 巴西 006
   - IL 3 → tg@nicevpn123
   - shadowsocks-2193744070
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - 美国 048
+  - 美国 049
   - IM 1 → tg@nicevpn123
   - shadowsocks-2178649067
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
-  - 泰国 001
+  - 美国 050
   - IM 2 → tg@nicevpn123
   - shadowsocks-2200849197
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - 美国 049
+  - 美国 051
   - IM 3 → tg@nicevpn123
   - shadowsocks-2177800953
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #3'
-  - 美国 050
+  - 美国 052
   - IR 1 → tg@nicevpn123
   - shadowsocks-2212138542
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - 美国 051
+  - 美国 053
   - IR 10 → tg@nicevpn123
   - shadowsocks-2178648913
   - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - 美国 052
+  - 美国 054
   - IR 11 → tg@nicevpn123
   - shadowsocks-2187435794
   - '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
-  - 美国 053
+  - 美国 055
   - IR 2 → tg@nicevpn123
   - shadowsocks-2233461719
   - 🇮🇷[www.v2nodes.com] vless-IR-1...
-  - 美国 054
+  - 美国 056
   - IR 3 → tg@nicevpn123
   - shadowsocks-2169848522
   - 🇯🇵[www.v2nodes.com] vless-JP-1...
-  - 美国 055
+  - 美国 057
   - IR 4 → tg@nicevpn123
   - shadowsocks-2177314635
   - 🇰🇿[www.v2nodes.com] vless-KZ-1...
-  - 美国 056
+  - 美国 058
   - IR 6 → tg@nicevpn123
   - shadowsocks-2200848199
   - 🇱🇻[www.v2nodes.com] vless-LV-1...
-  - 美国 057
+  - 美国 059
   - IR 7 → tg@nicevpn123
   - shadowsocks-2185170296
   - 🇳🇱[www.v2nodes.com] vless-NL-1...
-  - 美国 058
+  - 美国 060
   - IR 9 → tg@nicevpn123
   - shadowsocks-2236289285
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  - 美国 059
+  - 美国 061
   - IT 1 → tg@nicevpn123
   - shadowsocks-2176858570
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - 美国 060
+  - 美国 062
   - IT 10 → tg@nicevpn123
   - shadowsocks-2217883995
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - 美国 061
+  - 英国 002
   - IT 11 → tg@nicevpn123
   - shadowsocks-2178649358
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - 美国 062
+  - 美国 063
   - IT 12 → tg@nicevpn123
   - shadowsocks-2192394692
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
-  - 美国 063
+  - 美国 064
   - IT 14 → tg@nicevpn123
   - shadowsocks-2221322721
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  - 美国 064
+  - 美国 065
   - IT 15 → tg@nicevpn123
   - trojan-2150855425
   - 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - 美国 065
+  - 美国 074
   - IT 16 → tg@nicevpn123
   - vless-2181972866
   - 🇺🇸[www.v2nodes.com] vless-US-1...
-  - 美国 066
+  - 美国 075
   - IT 17 → tg@nicevpn123
   - vless-2181821056
   - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
-  - 美国 067
+  - 美国 076
   - IT 19 → tg@nicevpn123
   - vless-2133240738
   - '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
-  - 美国 068
+  - 美国 077
   - IT 2 → tg@nicevpn123
   - vless-2117070436
   - 🇦🇱[www.v2nodes.com] ss-AL-1490...
-  - 美国 069
+  - 美国 078
   - IT 20 → tg@nicevpn123
   - vless-2184784290
   - 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - 美国 070
+  - 美国 079
   - IT 22 → tg@nicevpn123
   - vless-2056837088
   - '🏳[www.v2nodes.com] ss- #1'
-  - 美国 071
+  - 美国 080
   - IT 23 → tg@nicevpn123
   - vless-2181581207
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - 美国 072
+  - 美国 081
   - IT 25 → tg@nicevpn123
   - vless-2221417217
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - 美国 073
+  - 美国 082
   - IT 28 → tg@nicevpn123
   - vless-2170213989
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - 美国 074
+  - 美国 083
   - IT 31 → tg@nicevpn123
   - vless-2231318582
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 美国 075
+  - 美国 084
   - IT 5 → tg@nicevpn123
   - vless-2155457302
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  - 美国 076
+  - 美国 085
   - IT 6 → tg@nicevpn123
   - vless-2199605402
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  - 美国 077
+  - 美国 086
   - IT 9 → tg@nicevpn123
   - vless-2232036232
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 美国 078
+  - 美国 087
   - KE 1 → tg@nicevpn123
   - vless-2170321846
   - 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  - 美国 079
+  - 美国 088
   - KZ 1 → tg@nicevpn123
   - vless-2207670799
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 美国 080
+  - 巴西 007
   - KZ 2 → tg@nicevpn123
   - vless-2233490562
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
-  - 美国 081
+  - 美国 089
   - KZ 3 → tg@nicevpn123
   - vless-2157231278
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
-  - 美国 082
+  - 美国 090
   - LT 1 → tg@nicevpn123
   - vless-2188475174
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
-  - 美国 083
+  - 印度 001
   - LT 2 → tg@nicevpn123
   - vless-2194716706
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
-  - 美国 084
+  - 美国 091
   - LT 3 → tg@nicevpn123
   - vless-2190478525
   - 🇩🇪[www.v2nodes.com] ss-DE-1627...
-  - 巴西 006
+  - 捷克 002
   - LT 4 → tg@nicevpn123
   - vless-2196137155
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
-  - 美国 085
+  - 乌克兰 001
   - LU 1 → tg@nicevpn123
   - vless-2180983938
   - 🇩🇪[www.v2nodes.com] ss-DE-1626...
-  - 美国 086
+  - 菲律宾 001
   - LU 2 → tg@nicevpn123
   - vless-2150056223
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 印度 001
+  - 乌兹别克斯坦 001
   - LV 1 → tg@nicevpn123
   - vless-2096718618
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  - 美国 087
-  - LV 2 → tg@nicevpn123
-  - vless-2207352499
-  - 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  - 捷克 002
-  - LV 3 → tg@nicevpn123
-  - vless-2212872176
-  - '🏳[www.v2nodes.com] ss- #2'
 - name: AUTO-HY2
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -5612,7 +5558,7 @@ proxy-groups:
   - 🇺🇸 United States [GH:SoliSpirit/v2ray-configs]
   - SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
   - 防范境外势力渗透
-  - 巴西 001
+  - 巴西 003
   - 🇩🇪_DE_德国_IPV4
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   - AF 1 → tg@nicevpn123
@@ -5623,7 +5569,7 @@ proxy-groups:
   - '防范境外势力渗透 #1'
   - 澳大利亚 001
   - 🇫🇷_FR_法国_IPV6
-  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
   - AL 1 → tg@nicevpn123
   - nl|f92b|puddincat07@Telegram
   - hysteria2-1832880265
@@ -5632,7 +5578,7 @@ proxy-groups:
   - '防范境外势力渗透 #2'
   - 澳大利亚 002
   - 🇫🇷_FR_法国_IPV6 (2)
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - AL 2 → tg@nicevpn123
   - nl|2d27|puddincat07@Telegram
   - hysteria2-1828373224
@@ -5641,6 +5587,7 @@ proxy-groups:
   - '防范境外势力渗透 #3'
   - 澳大利亚 003
   - 🇫🇷_FR_法国_IPV6 (3)
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
   - AO 1 → tg@nicevpn123
   - nl|8e6f|puddincat07@Telegram
   - hysteria2-2074642019
@@ -5649,61 +5596,68 @@ proxy-groups:
   - '防范境外势力渗透 #4'
   - 澳大利亚 004
   - 🇫🇷_FR_法国_IPV6 (4)
+  - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - AO 2 → tg@nicevpn123
   - nl|bc46|puddincat07@Telegram
   - hysteria2-1827145601
   - '🇫🇷 France/Paris [TG] #2'
   - VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-15.235.41.200:80
   - '防范境外势力渗透 #5'
-  - 美国 006
+  - 美国 010
   - 🇺🇸_US_美国_IPV4
+  - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - AR 1 → tg@nicevpn123
   - nl|6a01|puddincat07@Telegram
   - hysteria2-2073302088
   - 🇩🇪 Germany/Frankfurt am Main [TG]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-71.19.148.143:443
   - '防范境外势力渗透 #6'
-  - 英国 001
+  - 美国 011
   - 🇺🇸_US_美国_IPV4 (2)
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - AR 2 → tg@nicevpn123
   - nl|1cc0|puddincat07@Telegram
   - hysteria2-1929366684
   - 🇨🇦 Canada/Montreal [TG]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-38.92.10.226:45979
   - '防范境外势力渗透 #7'
-  - 巴西 003
+  - 美国 012
   - 🇹🇼_TW_台湾_IPV4
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - AR 3 → tg@nicevpn123
   - nl|468f|puddincat07@Telegram
   - hysteria2-1853331617
   - 🇺🇸 United States/Newark [TG]
   - SS-美国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-23.95.76.59:990
   - '防范境外势力渗透 #8'
-  - 俄罗斯 001
+  - 比利时 001
   - 🇭🇰_HK_香港_IPV4
+  - ❓Other_1|3.4MB/s
   - AR 4 → tg@nicevpn123
   - nl|5013|puddincat07@Telegram
   - shadowsocks-2175252826
   - 🇺🇸 United States/San Francisco [GH:ripaojiedian/freenode]
   - VMESS-加拿大-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-51.79.102.253:80
   - '防范境外势力渗透 #9'
-  - 美国 011
+  - 美国 013
   - 🇹🇼_TW_台湾_IPV4 (2)
+  - 🇯🇵JP_3|3.8MB/s
   - AR 5 → tg@nicevpn123
   - xx|14f5|puddincat07@Telegram
   - shadowsocks-2205943007
   - 🇺🇸 United States [GH:Surfboardv2ray/TGParse]
   - SSR-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.151.182.253:8080
   - 'https://a*******9.com #2'
-  - 德国 002
+  - 美国 014
   - 🇭🇰_HK_香港_IPV4 (2)
+  - 🇯🇵JP_4|4.8MB/s
   - AT 1 → tg@nicevpn123
   - nl|3eaa|puddincat07@Telegram
   - shadowsocks-2189698477
   - 🇺🇸 United States/Staten Island [TG]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-92.118.112.101:9483
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 俄罗斯 002
+  - 巴西 004
   - 🇺🇸_US_美国_IPV4 (3)
   - AT 2 → tg@nicevpn123
   - xx|0291|puddincat07@Telegram
@@ -5711,7 +5665,7 @@ proxy-groups:
   - 🇳🇱 The Netherlands/Rozendaal [GH:SoliSpirit/v2ray-configs]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-15.204.247.49:12000
   - '@OutlineReleasedKey #2'
-  - 瑞典 001
+  - 美国 015
   - 🇺🇸_US_美国_IPV4 (4)
   - AT 3 → tg@nicevpn123
   - sg|9317|puddincat07@Telegram
@@ -5719,7 +5673,7 @@ proxy-groups:
   - 🇺🇸 United States/Phoenix [GH:MatinGhanbari/v2ray-conf]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-pupas-shirting-unsung.freesocks.work:443
   - '@monix_shop8 🇺🇸'
-  - 美国 012
+  - 法国 002
   - 🇺🇸_US_美国_IPV4 (5)
   - AT 4 → tg@nicevpn123
   - us|2abc|puddincat07@Telegram
@@ -5727,7 +5681,7 @@ proxy-groups:
   - 🇳🇱 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe]
   - SS-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:990
   - '@monix_shop8 🇰🇿'
-  - 伊朗 002
+  - 日本 002
   - 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
   - BA 1 → tg@nicevpn123
   - it|cc8d|puddincat07@Telegram
@@ -5735,123 +5689,123 @@ proxy-groups:
   - '🇳🇱 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe] #2'
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-v2ray.codefyinc.com:443
   - 🚹97@v2ray_configs_pools
-  - 美国 013
+  - 美国 016
   - 🇫🇷_FR_法国_IPV4
   - BE 1 → tg@nicevpn123
   - shadowsocks-2169787318
   - 🇮🇪 Ireland/Dublin [TG]
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-23.95.75.146:443
   - ⚜️Join ->[Telegram:tik7net_vp...
-  - 英国 002
+  - 捷克 001
   - 🇺🇸_US_美国_IPV4 (6)
   - BE 2 → tg@nicevpn123
   - shadowsocks-2178648830
   - 🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-198.23.174.168:20086
   - vpnbaz
-  - 荷兰 003
+  - 美国 017
   - 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
   - BE 3 → tg@nicevpn123
   - shadowsocks-2222709965
   - '🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2'
   - SSR-英国-NF解锁加拿大地区非自制剧-ChatGPT-TikTok-YouTube-79.127.233.170:989
   - Telegram:@v2rayng3
-  - 美国 014
+  - 日本 003
   - 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
   - BE 4 → tg@nicevpn123
   - shadowsocks-2233462707
   - 🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c07.waimaojd.com:443
   - '@EXPRESSVPN_420'
-  - 中国 001
+  - 英国 001
   - 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4
   - BE 5 → tg@nicevpn123
   - shadowsocks-2174909790
   - '🇮🇪 Ireland/Dublin [TG] #2'
   - VMESS-美国>德国-NF解锁印度地区非自制剧-ChatGPT-TikTok-YouTube-support.zoom.us:8080
   - 🚹100@v2ray_configs_pools
-  - 美国 015
+  - 美国 018
   - BG 1 → tg@nicevpn123
   - shadowsocks-2205942980
   - 🇩🇪 Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-209.126.84.189:443
   - 🩵+@Azarakhsh_Proxy+🩷
-  - 中国 002
+  - 美国 019
   - BG 10 → tg@nicevpn123
   - shadowsocks-2212138538
   - '🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs] #2'
   - VMESS-未知>澳大利亚-NF解锁澳大利亚自制剧-ChatGPT-TikTok-YouTube-sy4.620720.xyz:443
   - 'vpnbaz #1'
-  - 美国 016
+  - 美国 020
   - BG 11 → tg@nicevpn123
   - shadowsocks-2233462695
   - VMESS-未知>美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-hgtrojan.zabc.net:2083
   - '@prrofile_purple | ViP ⚡'
-  - 英国 003
+  - 伯利兹 001
   - BG 12 → tg@nicevpn123
   - shadowsocks-2212404475
   - SS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-107.175.87.207:10011
   - '@KAFING_2'
-  - 美国 017
+  - 伯利兹 002
   - BG 13 → tg@nicevpn123
   - shadowsocks-2186688341
   - VMESS-美国-NF解锁自制剧-ChatGPT-TikTok-YouTube-cg1c01.waimaojd.com:443
   - '@KAFING_2 #2'
-  - 美国 018
+  - 伯利兹 003
   - BG 14 → tg@nicevpn123
   - shadowsocks-2208015659
   - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c04.waimaojd.com:443
   - '@OutlineReleasedKey #3'
-  - 其他 011
+  - 美国 021
   - BG 15 → tg@nicevpn123
   - shadowsocks-2233461746
   - VMESS-美国-ChatGPT-TikTok-YouTube-cg1c14.waimaojd.com:443
   - '@OutlineReleasedKey #4'
-  - 其他 012
+  - 美国 022
   - BG 16 → tg@nicevpn123
   - shadowsocks-2178648872
   - '@OutlineReleasedKey #5'
-  - 美国 019
+  - 美国 023
   - BG 17 → tg@nicevpn123
   - shadowsocks-2213886443
   - '@zyzzzoao'
-  - 其他 013
+  - 美国 024
   - BG 18 → tg@nicevpn123
   - shadowsocks-2175252706
   - '@WallWeb Enzonic 🇫🇷 France Rou...'
-  - 其他 016
+  - 美国 025
   - BG 19 → tg@nicevpn123
   - shadowsocks-2179486749
   - 🇫🇷FR_2|3.7MB/s
-  - 美国 028
+  - 美国 026
   - BG 3 → tg@nicevpn123
   - shadowsocks-2231302540
   - '@meliproxyy'
-  - 美国 029
+  - 美国 027
   - BG 5 → tg@nicevpn123
   - shadowsocks-2208015655
   - '@confiig_hub #1'
-  - 捷克 001
+  - 美国 028
   - BG 7 → tg@nicevpn123
   - shadowsocks-2208015672
   - Telegram@vpnjey
-  - 美国 030
+  - 美国 029
   - BR 1 → tg@nicevpn123
   - shadowsocks-2179486773
   - 'Telegram@vpnjey #1'
-  - 日本 001
+  - 美国 030
   - CH 1 → tg@nicevpn123
   - shadowsocks-2205943000
   - 'Telegram@vpnjey #2'
-  - 英国 004
+  - 美国 031
   - CH 2 → tg@nicevpn123
   - shadowsocks-2222758031
   - 'Telegram@vpnjey #3'
-  - 美国 031
+  - 美国 032
   - CH 3 → tg@nicevpn123
   - shadowsocks-2208015664
   - 'Telegram@vpnjey #4'
-  - 美国 032
+  - 巴西 005
   - CH 4 → tg@nicevpn123
   - shadowsocks-2219168275
   - 'Telegram@vpnjey #5'
@@ -5863,250 +5817,242 @@ proxy-groups:
   - CY 1 → tg@nicevpn123
   - shadowsocks-2178649314
   - 'Telegram@vpnjey #7'
-  - 伯利兹 001
+  - 美国 035
   - EC 1 → tg@nicevpn123
   - shadowsocks-1957196928
   - 'Telegram@vpnjey #8'
-  - 伯利兹 002
+  - 美国 036
   - FI 1 → tg@nicevpn123
   - shadowsocks-2213886448
   - 'Telegram@vpnjey #9'
-  - 伯利兹 003
+  - 美国 037
   - FI 2 → tg@nicevpn123
   - shadowsocks-2175252805
   - 'Telegram@vpnjey #10'
-  - 美国 035
+  - 美国 038
   - IE 1 → tg@nicevpn123
   - shadowsocks-2225703469
   - 'Telegram@vpnjey #11'
-  - 美国 036
+  - 美国 039
   - IE 10 → tg@nicevpn123
   - shadowsocks-2179487662
   - 'Telegram@vpnjey #12'
-  - 巴西 005
+  - 美国 040
   - IE 11 → tg@nicevpn123
   - shadowsocks-2208015666
   - 'Telegram@vpnjey #13'
-  - 美国 037
+  - 美国 041
   - IE 2 → tg@nicevpn123
   - shadowsocks-2206727266
   - 'Telegram@vpnjey #14'
-  - 美国 038
+  - 泰国 001
   - IE 3 → tg@nicevpn123
   - shadowsocks-2178648941
   - 'Telegram@vpnjey #15'
-  - 美国 039
+  - 美国 042
   - IE 4 → tg@nicevpn123
   - shadowsocks-2207506580
   - 'Telegram@vpnjey #16'
-  - 美国 040
+  - 美国 043
   - IE 5 → tg@nicevpn123
   - shadowsocks-2179486683
   - 'Telegram@vpnjey #17'
-  - 美国 041
+  - 美国 044
   - IE 6 → tg@nicevpn123
   - shadowsocks-2179486755
   - 🏳[www.v2nodes.com] vless-
-  - 美国 042
+  - 美国 045
   - IE 7 → tg@nicevpn123
   - shadowsocks-2174909849
   - 🇳🇱[www.v2nodes.com] vless-NL
-  - 美国 043
+  - 美国 046
   - IE 8 → tg@nicevpn123
   - shadowsocks-2178648950
   - 🇸🇬[www.v2nodes.com] vless-SG-3...
-  - 美国 044
+  - 伊朗 003
   - IE 9 → tg@nicevpn123
   - shadowsocks-2197518736
   - '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  - 美国 045
+  - 美国 047
   - IL 1 → tg@nicevpn123
   - shadowsocks-2208264285
   - '🏳[www.v2nodes.com] vless- #1'
-  - 美国 046
+  - 美国 048
   - IL 2 → tg@nicevpn123
   - shadowsocks-2174909799
   - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 美国 047
+  - 巴西 006
   - IL 3 → tg@nicevpn123
   - shadowsocks-2193744070
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  - 美国 048
+  - 美国 049
   - IM 1 → tg@nicevpn123
   - shadowsocks-2178649067
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
-  - 泰国 001
+  - 美国 050
   - IM 2 → tg@nicevpn123
   - shadowsocks-2200849197
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - 美国 049
+  - 美国 051
   - IM 3 → tg@nicevpn123
   - shadowsocks-2177800953
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #3'
-  - 美国 050
+  - 美国 052
   - IR 1 → tg@nicevpn123
   - shadowsocks-2212138542
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  - 美国 051
+  - 美国 053
   - IR 10 → tg@nicevpn123
   - shadowsocks-2178648913
   - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - 美国 052
+  - 美国 054
   - IR 11 → tg@nicevpn123
   - shadowsocks-2187435794
   - '🇭🇰[www.v2nodes.com] vless-HK-1... #2'
-  - 美国 053
+  - 美国 055
   - IR 2 → tg@nicevpn123
   - shadowsocks-2233461719
   - 🇮🇷[www.v2nodes.com] vless-IR-1...
-  - 美国 054
+  - 美国 056
   - IR 3 → tg@nicevpn123
   - shadowsocks-2169848522
   - 🇯🇵[www.v2nodes.com] vless-JP-1...
-  - 美国 055
+  - 美国 057
   - IR 4 → tg@nicevpn123
   - shadowsocks-2177314635
   - 🇰🇿[www.v2nodes.com] vless-KZ-1...
-  - 美国 056
+  - 美国 058
   - IR 6 → tg@nicevpn123
   - shadowsocks-2200848199
   - 🇱🇻[www.v2nodes.com] vless-LV-1...
-  - 美国 057
+  - 美国 059
   - IR 7 → tg@nicevpn123
   - shadowsocks-2185170296
   - 🇳🇱[www.v2nodes.com] vless-NL-1...
-  - 美国 058
+  - 美国 060
   - IR 9 → tg@nicevpn123
   - shadowsocks-2236289285
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  - 美国 059
+  - 美国 061
   - IT 1 → tg@nicevpn123
   - shadowsocks-2176858570
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - 美国 060
+  - 美国 062
   - IT 10 → tg@nicevpn123
   - shadowsocks-2217883995
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  - 美国 061
+  - 英国 002
   - IT 11 → tg@nicevpn123
   - shadowsocks-2178649358
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
-  - 美国 062
+  - 美国 063
   - IT 12 → tg@nicevpn123
   - shadowsocks-2192394692
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
-  - 美国 063
+  - 美国 064
   - IT 14 → tg@nicevpn123
   - shadowsocks-2221322721
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
-  - 美国 064
+  - 美国 065
   - IT 15 → tg@nicevpn123
   - trojan-2150855425
   - 🇹🇭[www.v2nodes.com] vless-TH-1...
-  - 美国 065
+  - 美国 074
   - IT 16 → tg@nicevpn123
   - vless-2181972866
   - 🇺🇸[www.v2nodes.com] vless-US-1...
-  - 美国 066
+  - 美国 075
   - IT 17 → tg@nicevpn123
   - vless-2181821056
   - '🇺🇸[www.v2nodes.com] vless-US-1... #1'
-  - 美国 067
+  - 美国 076
   - IT 19 → tg@nicevpn123
   - vless-2133240738
   - '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
-  - 美国 068
+  - 美国 077
   - IT 2 → tg@nicevpn123
   - vless-2117070436
   - 🇦🇱[www.v2nodes.com] ss-AL-1490...
-  - 美国 069
+  - 美国 078
   - IT 20 → tg@nicevpn123
   - vless-2184784290
   - 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - 美国 070
+  - 美国 079
   - IT 22 → tg@nicevpn123
   - vless-2056837088
   - '🏳[www.v2nodes.com] ss- #1'
-  - 美国 071
+  - 美国 080
   - IT 23 → tg@nicevpn123
   - vless-2181581207
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - 美国 072
+  - 美国 081
   - IT 25 → tg@nicevpn123
   - vless-2221417217
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - 美国 073
+  - 美国 082
   - IT 28 → tg@nicevpn123
   - vless-2170213989
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - 美国 074
+  - 美国 083
   - IT 31 → tg@nicevpn123
   - vless-2231318582
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 美国 075
+  - 美国 084
   - IT 5 → tg@nicevpn123
   - vless-2155457302
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  - 美国 076
+  - 美国 085
   - IT 6 → tg@nicevpn123
   - vless-2199605402
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  - 美国 077
+  - 美国 086
   - IT 9 → tg@nicevpn123
   - vless-2232036232
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
-  - 美国 078
+  - 美国 087
   - KE 1 → tg@nicevpn123
   - vless-2170321846
   - 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  - 美国 079
+  - 美国 088
   - KZ 1 → tg@nicevpn123
   - vless-2207670799
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 美国 080
+  - 巴西 007
   - KZ 2 → tg@nicevpn123
   - vless-2233490562
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
-  - 美国 081
+  - 美国 089
   - KZ 3 → tg@nicevpn123
   - vless-2157231278
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
-  - 美国 082
+  - 美国 090
   - LT 1 → tg@nicevpn123
   - vless-2188475174
   - '🇨🇭[www.v2nodes.com] ss-CH-1626... #3'
-  - 美国 083
+  - 印度 001
   - LT 2 → tg@nicevpn123
   - vless-2194716706
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
-  - 美国 084
+  - 美国 091
   - LT 3 → tg@nicevpn123
   - vless-2190478525
   - 🇩🇪[www.v2nodes.com] ss-DE-1627...
-  - 巴西 006
+  - 捷克 002
   - LT 4 → tg@nicevpn123
   - vless-2196137155
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
-  - 美国 085
+  - 乌克兰 001
   - LU 1 → tg@nicevpn123
   - vless-2180983938
   - 🇩🇪[www.v2nodes.com] ss-DE-1626...
-  - 美国 086
+  - 菲律宾 001
   - LU 2 → tg@nicevpn123
   - vless-2150056223
   - '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  - 印度 001
+  - 乌兹别克斯坦 001
   - LV 1 → tg@nicevpn123
   - vless-2096718618
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  - 美国 087
-  - LV 2 → tg@nicevpn123
-  - vless-2207352499
-  - 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  - 捷克 002
-  - LV 3 → tg@nicevpn123
-  - vless-2212872176
-  - '🏳[www.v2nodes.com] ss- #2'
 rules:
 - GEOIP,LAN,DIRECT
 - GEOIP,CN,DIRECT
